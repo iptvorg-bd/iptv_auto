@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 472,
+    "total_channels": 477,
     "status": "success",
     "channels": [
         {
@@ -1085,6 +1085,12 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/43.m3u8"
         },
         {
+            "name": "NTV TV UK",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ntv_tv_uk.png",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8"
+        },
+        {
             "name": "Peace TV Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peace_tv_bangla.png",
             "group": "Bangla",
@@ -1198,13 +1204,6 @@
             "logo": "https://i.postimg.cc/bYCgM3dF/Somoy-TV.jpg",
             "group": "Bangla",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/38.m3u8"
-        },
-        {
-            "name": "Sony Aath",
-            "logo": "https://i.postimg.cc/ZqgJkbLq/20250529-111438.png",
-            "group": "Bangla",
-            "stream_url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-            "referer": "https://techandeat.online"
         },
         {
             "name": "SONY AATH",
@@ -1780,10 +1779,22 @@
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         },
         {
+            "name": "TNT Sports 1",
+            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
+            "group": "Sports",
+            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2505/index.m3u8"
+        },
+        {
             "name": "TNT SPORTS 1 HD",
             "logo": "https://i.postimg.cc/zvdkSTXs/TNT-Sports-1.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/27.m3u8"
+        },
+        {
+            "name": "TNT Sports 2",
+            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
+            "group": "Sports",
+            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2506/index.m3u8"
         },
         {
             "name": "TNT SPORTS 2 HD",
@@ -1792,10 +1803,22 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/28.m3u8"
         },
         {
+            "name": "TNT Sports 3",
+            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
+            "group": "Sports",
+            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/6564/index.m3u8"
+        },
+        {
             "name": "TNT SPORTS 3 HD",
             "logo": "https://i.postimg.cc/Wp9my6s3/TNT-Sports-3.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/29.m3u8"
+        },
+        {
+            "name": "TNT Sports 4",
+            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
+            "group": "Sports",
+            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/19054/index.m3u8"
         },
         {
             "name": "TSN 1",
@@ -2232,12 +2255,6 @@
             "stream_url": "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8"
         },
         {
-            "name": "EN | FX 1 Movies",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/1200px-FX_Logo_2023.svg.png",
-            "group": "English Movie",
-            "stream_url": "https://fxtvhls.wns.live/hls/stream.m3u8"
-        },
-        {
             "name": "EN | FX2",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_fx2.png",
             "group": "English Movie",
@@ -2505,6 +2522,12 @@
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/203.ts"
         },
         {
+            "name": "Zee TV",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_tv.png",
+            "group": "Hindi",
+            "stream_url": "http://41.205.93.154/ZEE-TV/index.m3u8"
+        },
+        {
             "name": "ZEE TV HD",
             "logo": "https://i.postimg.cc/05cgH36Q/Zee-TV.jpg",
             "group": "Hindi",
@@ -2613,6 +2636,12 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary & Info",
             "stream_url": "https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8"
+        },
+        {
+            "name": "Animal Planet HD",
+            "logo": "https://i.postimg.cc/43NXkFx5/20240823_023458.png",
+            "group": "Documentary & Info",
+            "stream_url": "http://27.124.71.27/Animal_Planet/index.m3u8"
         },
         {
             "name": "Discovery",
