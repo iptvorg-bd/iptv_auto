@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 477,
+    "total_channels": 471,
     "status": "success",
     "channels": [
         {
@@ -1344,12 +1344,6 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8"
         },
         {
-            "name": "Astro Cricbuzz",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
-        },
-        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -1593,12 +1587,6 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8"
         },
         {
-            "name": "Sony Sports Ten 3 HD Hindi",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
-        },
-        {
             "name": "SONY SPORTS TEN 5 HD",
             "logo": "https://i.postimg.cc/7L5TW8tJ/Sony-Ten-5-HD.jpg",
             "group": "Sports",
@@ -1779,22 +1767,10 @@
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         },
         {
-            "name": "TNT Sports 1",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2505/index.m3u8"
-        },
-        {
             "name": "TNT SPORTS 1 HD",
             "logo": "https://i.postimg.cc/zvdkSTXs/TNT-Sports-1.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/27.m3u8"
-        },
-        {
-            "name": "TNT Sports 2",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2506/index.m3u8"
         },
         {
             "name": "TNT SPORTS 2 HD",
@@ -1803,22 +1779,10 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/28.m3u8"
         },
         {
-            "name": "TNT Sports 3",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/6564/index.m3u8"
-        },
-        {
             "name": "TNT SPORTS 3 HD",
             "logo": "https://i.postimg.cc/Wp9my6s3/TNT-Sports-3.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/29.m3u8"
-        },
-        {
-            "name": "TNT Sports 4",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/19054/index.m3u8"
         },
         {
             "name": "TSN 1",
@@ -2201,12 +2165,6 @@
             "stream_url": "http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=scn"
         },
         {
-            "name": "Star Gold Thrills",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_gold_thrills.png",
-            "group": "Hindi Movie",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts"
-        },
-        {
             "name": "Zee Action",
             "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540",
             "group": "Hindi Movie",
@@ -2253,6 +2211,12 @@
             "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cinemax-moremax-us.png?raw=true",
             "group": "English Movie",
             "stream_url": "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8"
+        },
+        {
+            "name": "EN | FX 1 Movies",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/1200px-FX_Logo_2023.svg.png",
+            "group": "English Movie",
+            "stream_url": "https://fxtvhls.wns.live/hls/stream.m3u8"
         },
         {
             "name": "EN | FX2",
