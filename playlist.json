@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 455,
+    "total_channels": 459,
     "status": "success",
     "channels": [
         {
@@ -171,6 +171,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_independent_television.png",
             "group": "Bangla",
             "stream_url": "http://103.135.253.32:8080/Indipendent/index.m3u8"
+        },
+        {
+            "name": "BD | Jago News 24",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_jago_news_24.webp",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8"
         },
         {
             "name": "BD | JAMUNA TV",
@@ -379,6 +385,12 @@
             "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
             "group": "Bangla",
             "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8"
+        },
+        {
+            "name": "Channel S",
+            "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8"
         },
         {
             "name": "Channel S UK",
@@ -629,6 +641,12 @@
             "logo": "https://dtil.tmsimg.com/assets/s143018_ld_h15_aa.png?lock=720x540",
             "group": "Bangla",
             "stream_url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8"
+        },
+        {
+            "name": "Gazi TV",
+            "logo": "https://i.imgur.com/2Lzhiq6.png",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8"
         },
         {
             "name": "Gazi TV",
@@ -1789,6 +1807,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/willow_by_cricbuzz.png",
             "group": "Sports",
             "stream_url": "https://tvsen5.aynaott.com/willowhd/index.m3u8"
+        },
+        {
+            "name": "Willow Sports",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/willow_sports.png",
+            "group": "Sports",
+            "stream_url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
         },
         {
             "name": "Willow Sports",
