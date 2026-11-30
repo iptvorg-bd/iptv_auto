@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 459,
+    "total_channels": 469,
     "status": "success",
     "channels": [
         {
@@ -417,10 +417,22 @@
             "stream_url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8"
         },
         {
+            "name": "Colors Bangla",
+            "logo": "https://dtil.tmsimg.com/assets/s157577_ld_h15_aa.png?lock=720x540",
+            "group": "Bangla",
+            "stream_url": "http://live.balajibroadband.com:3500/live/756.m3u8"
+        },
+        {
             "name": "Colors Bangla Cinema",
             "logo": "https://i.postimg.cc/13pfykGD/20250602-220936.png",
             "group": "Bangla",
             "stream_url": "http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=scn"
+        },
+        {
+            "name": "Colors Bangla Cinema",
+            "logo": "https://dtil.tmsimg.com/assets/s142748_ld_h15_aa.png?lock=720x540",
+            "group": "Bangla",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1657.m3u8"
         },
         {
             "name": "Colors Bangla HD",
@@ -1194,6 +1206,13 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/38.m3u8"
         },
         {
+            "name": "Sony Aath",
+            "logo": "https://i.postimg.cc/ZqgJkbLq/20250529-111438.png",
+            "group": "Bangla",
+            "stream_url": "http://27.124.71.27/Sony_Aath/index.m3u8",
+            "referer": "https://techandeat.online"
+        },
+        {
             "name": "SONY AATH",
             "logo": "https://i.postimg.cc/xCKr5B9J/SONY-AATH.png",
             "group": "Bangla",
@@ -1252,6 +1271,18 @@
             "logo": "https://i.postimg.cc/y88mJsQC/20240823_020415.png",
             "group": "Bangla",
             "stream_url": "http://103.89.248.130:8082/sunbangla/index.m3u8"
+        },
+        {
+            "name": "Thikana",
+            "logo": "https://ui-avatars.com/api/?name=Thikana&background=17324d&color=ffffff&size=256&length=3&format=png",
+            "group": "Bangla",
+            "stream_url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8"
+        },
+        {
+            "name": "Thikana Television",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/thikana_television.png",
+            "group": "Bangla",
+            "stream_url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
         },
         {
             "name": "Zee 24 Ghanta",
@@ -1318,12 +1349,6 @@
             "logo": "https://i.postimg.cc/HncZYhLk/A-Sports.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8"
-        },
-        {
-            "name": "Astro Cricbuzz",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
         },
         {
             "name": "BeiN Sports 1",
@@ -1975,6 +2000,18 @@
             "stream_url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8"
         },
         {
+            "name": "Colors Cineplex Bollywood",
+            "logo": "https://i.imgur.com/EbHSQAJ.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1763.m3u8"
+        },
+        {
+            "name": "Colors Cineplex Superhit",
+            "logo": "https://i.imgur.com/79g2kMA.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1450.m3u8"
+        },
+        {
             "name": "Goldmines",
             "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Goldmines%20Logo_Transparent.png",
             "group": "Hindi Movie",
@@ -2064,6 +2101,12 @@
             "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
             "group": "Hindi Movie",
             "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
+        },
+        {
+            "name": "Sony Max 1",
+            "logo": "https://i.postimg.cc/251DGH5w/20260930-231736.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/3418.m3u8"
         },
         {
             "name": "Sony Max 2",
@@ -2226,6 +2269,12 @@
             "referer": "https://techandeat.online"
         },
         {
+            "name": "Sony Pix",
+            "logo": "https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540",
+            "group": "English Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/762.m3u8"
+        },
+        {
             "name": "Star Maa Movies",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_maa_movies.png",
             "group": "English Movie",
@@ -2278,6 +2327,12 @@
             "logo": "https://i.postimg.cc/pdy3k1qZ/20251202-090150.png",
             "group": "Hindi",
             "stream_url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8"
+        },
+        {
+            "name": "Colors",
+            "logo": "https://i.postimg.cc/F1t6r1gv/20240823_023247.png",
+            "group": "Hindi",
+            "stream_url": "http://live.balajibroadband.com:3500/live/144.m3u8"
         },
         {
             "name": "Colors Rishtey Americas",
@@ -2381,6 +2436,12 @@
             "group": "Hindi",
             "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009273",
             "referer": "https://techandeat.online"
+        },
+        {
+            "name": "Sony SAB",
+            "logo": "https://i.postimg.cc/Gpz6FLrP/20240823_023114.png",
+            "group": "Hindi",
+            "stream_url": "http://live.balajibroadband.com:3500/live/471.m3u8"
         },
         {
             "name": "Sony Sab HD",
@@ -2488,6 +2549,12 @@
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         },
         {
+            "name": "Nick Bangla",
+            "logo": "https://i.postimg.cc/4dQCpzTm/20250630-050342.png",
+            "group": "Kids",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
+        },
+        {
             "name": "NICK BANGLA",
             "logo": "https://i.postimg.cc/9XvQFHny/Nick-Bangla.jpg",
             "group": "Kids",
@@ -2498,12 +2565,6 @@
             "logo": "https://i.postimg.cc/502gHPf7/POGO1664977122.jpg",
             "group": "Kids",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8"
-        },
-        {
-            "name": "Sonic Bangla",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
-            "group": "Kids",
-            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
