@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 469,
+    "total_channels": 468,
     "status": "success",
     "channels": [
         {
@@ -385,12 +385,6 @@
             "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
             "group": "Bangla",
             "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8"
-        },
-        {
-            "name": "Channel S",
-            "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
-            "group": "Bangla",
-            "stream_url": "https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8"
         },
         {
             "name": "Channel S UK",
@@ -1351,6 +1345,12 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8"
         },
         {
+            "name": "Astro Cricbuzz",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
+        },
+        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -2208,12 +2208,6 @@
             "stream_url": "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8"
         },
         {
-            "name": "EN | FX 1 Movies",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/1200px-FX_Logo_2023.svg.png",
-            "group": "English Movie",
-            "stream_url": "https://fxtvhls.wns.live/hls/stream.m3u8"
-        },
-        {
             "name": "EN | FX2",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_fx2.png",
             "group": "English Movie",
@@ -2393,12 +2387,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dd_bharati.png",
             "group": "Hindi",
             "stream_url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8"
-        },
-        {
-            "name": "ENT | DD National HD",
-            "logo": "https://static.wikia.nocookie.net/logopedia/images/2/2a/Ddnational2023.png",
-            "group": "Hindi",
-            "stream_url": "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8"
         },
         {
             "name": "ENT | Shemaroo TV",
@@ -2603,6 +2591,12 @@
             "stream_url": "https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8"
         },
         {
+            "name": "DISCOVERY BANGLA",
+            "logo": "https://i.postimg.cc/bJbPMs9m/Discovery.png",
+            "group": "Documentary & Info",
+            "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8"
+        },
+        {
             "name": "Discovery Channel",
             "logo": "https://iptvx.one/picons/discovery-channel.png",
             "group": "Documentary & Info",
@@ -2612,7 +2606,7 @@
             "name": "Discovery HD",
             "logo": "https://i.postimg.cc/k4xxp7zh/20251002-232031.png",
             "group": "Documentary & Info",
-            "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/63.m3u8"
+            "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8"
         },
         {
             "name": "Discovery Hindi",
