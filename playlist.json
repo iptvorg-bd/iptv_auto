@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 468,
+    "total_channels": 469,
     "status": "success",
     "channels": [
         {
@@ -225,6 +225,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/boishakhi_tv.svg",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/tracks-v1a1/mono.ts.m3u8"
+        },
+        {
+            "name": "Boishakhi TV",
+            "logo": "https://i.imgur.com/gxL05Y4.png",
+            "group": "Bangla",
+            "stream_url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
         },
         {
             "name": "BTV",
@@ -587,12 +593,6 @@
             "logo": "https://i.postimg.cc/rsDjtcFp/20240822_225424.png",
             "group": "Bangla",
             "stream_url": "http://ekusheyserver.com/etvlivesn.m3u8"
-        },
-        {
-            "name": "Ekushey TV",
-            "logo": "https://i.postimg.cc/rsDjtcFp/20240822_225424.png",
-            "group": "Bangla",
-            "stream_url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
         },
         {
             "name": "Ekushey TV",
@@ -1561,6 +1561,12 @@
             "name": "Sky Sports Cricket HD",
             "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
             "group": "Sports",
+            "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/7343/index.m3u8"
+        },
+        {
+            "name": "Sky Sports Cricket HD",
+            "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
+            "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/7343/index.m3u8"
         },
         {
@@ -1568,6 +1574,12 @@
             "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5039/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS PREMIER LEAGUE",
+            "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
+            "group": "Sports",
+            "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/5042/index.m3u8"
         },
         {
             "name": "SKY SPORTS PREMIER LEAGUE",
@@ -2103,12 +2115,6 @@
             "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
         },
         {
-            "name": "Sony Max 1",
-            "logo": "https://i.postimg.cc/251DGH5w/20260930-231736.png",
-            "group": "Hindi Movie",
-            "stream_url": "http://live.balajibroadband.com:3500/live/3418.m3u8"
-        },
-        {
             "name": "Sony Max 2",
             "logo": "https://i.postimg.cc/KYbYqvJh/20250529-132238.png",
             "group": "Hindi Movie",
@@ -2389,6 +2395,12 @@
             "stream_url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8"
         },
         {
+            "name": "ENT | DD National HD",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/2/2a/Ddnational2023.png",
+            "group": "Hindi",
+            "stream_url": "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8"
+        },
+        {
             "name": "ENT | Shemaroo TV",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1b/Shemaroo_TV.svg",
             "group": "Hindi",
@@ -2469,12 +2481,6 @@
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/203.ts"
         },
         {
-            "name": "Zee TV",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_tv.png",
-            "group": "Hindi",
-            "stream_url": "http://41.205.93.154/ZEE-TV/index.m3u8"
-        },
-        {
             "name": "ZEE TV HD",
             "logo": "https://i.postimg.cc/05cgH36Q/Zee-TV.jpg",
             "group": "Hindi",
@@ -2553,6 +2559,12 @@
             "logo": "https://i.postimg.cc/502gHPf7/POGO1664977122.jpg",
             "group": "Kids",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8"
+        },
+        {
+            "name": "Sonic Bangla",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
+            "group": "Kids",
+            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
@@ -2770,12 +2782,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_9xm.png",
             "group": "Music",
             "stream_url": "https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8"
-        },
-        {
-            "name": "MU | B4U Music India",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_b4u_music_india.png",
-            "group": "Music",
-            "stream_url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8"
         },
         {
             "name": "MU | YRF Music HD",
