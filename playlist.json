@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 462,
+    "total_channels": 466,
     "status": "success",
     "channels": [
         {
@@ -375,12 +375,6 @@
         },
         {
             "name": "Channel S",
-            "logo": "https://i.postimg.cc/nV38nLkH/20260913-092507.png",
-            "group": "Bangla",
-            "stream_url": "https://box.bbaria.net:8083/ChannelS/video.m3u8"
-        },
-        {
-            "name": "Channel S",
             "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
             "group": "Bangla",
             "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8"
@@ -610,12 +604,6 @@
             "logo": "https://i.postimg.cc/rsDjtcFp/20240822_225424.png",
             "group": "Bangla",
             "stream_url": "https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8"
-        },
-        {
-            "name": "Ekushey TV",
-            "logo": "https://i.postimg.cc/rsDjtcFp/20240822_225424.png",
-            "group": "Bangla",
-            "stream_url": "https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream2.m3u8"
         },
         {
             "name": "Enter TV",
@@ -1350,12 +1338,6 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8"
         },
         {
-            "name": "Astro Cricbuzz",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
-        },
-        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -1446,12 +1428,6 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8"
         },
         {
-            "name": "DAZN LaLiga HD",
-            "logo": "https://i.ibb.co.com/CpfVC7xc/images.png",
-            "group": "Sports",
-            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31856/index.m3u8"
-        },
-        {
             "name": "Dubai Sports 1",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
             "group": "Sports",
@@ -1512,12 +1488,6 @@
             "logo": "https://i.postimg.cc/52wrQTSg/GEO-SUPER.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/20.m3u8"
-        },
-        {
-            "name": "M+ LaLiga HD",
-            "logo": "https://i.ibb.co.com/7dd0RGhB/images-1.png",
-            "group": "Sports",
-            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8"
         },
         {
             "name": "MIXER | NBC Sports",
@@ -1611,22 +1581,44 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8"
         },
         {
-            "name": "Sony Sports Ten 3 HD Hindi",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
-        },
-        {
             "name": "SONY SPORTS TEN 5 HD",
             "logo": "https://i.postimg.cc/7L5TW8tJ/Sony-Ten-5-HD.jpg",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/15.m3u8"
         },
         {
+            "name": "Sony Ten 1",
+            "logo": "https://i.postimg.cc/cH2Cc7zX/20250529-122631.png",
+            "group": "Sports",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009276",
+            "referer": "https://techandeat.online"
+        },
+        {
+            "name": "Sony Ten 2",
+            "logo": "https://i.postimg.cc/x12k7R1Z/20250529-122855.png",
+            "group": "Sports",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009277",
+            "referer": "https://techandeat.online"
+        },
+        {
+            "name": "Sony Ten 3",
+            "logo": "https://i.postimg.cc/vH9g3jb9/20250529-123011.png",
+            "group": "Sports",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009278",
+            "referer": "https://techandeat.online"
+        },
+        {
             "name": "Sony Ten 3",
             "logo": "https://i.ibb.co.com/rfbqJxMh/Sony-Sports-Ten-3.webp",
             "group": "Sports",
             "stream_url": "http://103.89.248.130:8082/sony-ten3/index.m3u8"
+        },
+        {
+            "name": "Sony Ten 5",
+            "logo": "https://i.postimg.cc/kMLRN93q/20250529-123147.png",
+            "group": "Sports",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009275",
+            "referer": "https://techandeat.online"
         },
         {
             "name": "Star Sports 1",
@@ -2074,15 +2066,16 @@
         },
         {
             "name": "Sony Max",
-            "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
+            "logo": "https://i.postimg.cc/zX9vhkhB/20250529-131834.png",
             "group": "Hindi Movie",
-            "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009249",
+            "referer": "https://techandeat.online"
         },
         {
             "name": "Sony Max",
             "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
             "group": "Hindi Movie",
-            "stream_url": "http://live.balajibroadband.com:3500/live/483.m3u8"
+            "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
         },
         {
             "name": "Sony Max",
@@ -2097,16 +2090,37 @@
             "stream_url": "http://live.balajibroadband.com:3500/live/3418.m3u8"
         },
         {
+            "name": "Sony Max 2",
+            "logo": "https://i.postimg.cc/KYbYqvJh/20250529-132238.png",
+            "group": "Hindi Movie",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000044878",
+            "referer": "https://techandeat.online"
+        },
+        {
             "name": "Sony Max HD",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_max_hd.png",
             "group": "Hindi Movie",
             "stream_url": "http://103.135.253.32:8080/Sony-Max-HD/index.m3u8"
         },
         {
+            "name": "Sony Max HD",
+            "logo": "https://i.postimg.cc/zX9vhkhB/20250529-131834.png",
+            "group": "Hindi Movie",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009247",
+            "referer": "https://techandeat.online"
+        },
+        {
             "name": "SONY MAX HD",
             "logo": "https://i.postimg.cc/vZmZNfHd/Sony-Max-HD.jpg",
             "group": "Hindi Movie",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8"
+        },
+        {
+            "name": "Sony Wah",
+            "logo": "https://i.postimg.cc/vH1DDKck/20250529-132424.png",
+            "group": "Hindi Movie",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009253",
+            "referer": "https://techandeat.online"
         },
         {
             "name": "Sony WAH",
@@ -2221,6 +2235,19 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_2.png",
             "group": "English Movie",
             "stream_url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8"
+        },
+        {
+            "name": "Movies Now",
+            "logo": "https://i.postimg.cc/pLWxtpML/20260402-212201.png",
+            "group": "English Movie",
+            "stream_url": "http://27.124.71.27/Movies_Now/index.m3u8"
+        },
+        {
+            "name": "Sony Pix",
+            "logo": "https://i.postimg.cc/yYTkD4Z5/20251222-213710.png",
+            "group": "English Movie",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009258",
+            "referer": "https://techandeat.online"
         },
         {
             "name": "Sony Pix",
@@ -2385,10 +2412,24 @@
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/144.ts"
         },
         {
+            "name": "Sony Pal",
+            "logo": "https://i.postimg.cc/rsHmQ1Yf/20250529-132755.png",
+            "group": "Hindi",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009273",
+            "referer": "https://techandeat.online"
+        },
+        {
             "name": "Sony SAB",
             "logo": "https://i.postimg.cc/Gpz6FLrP/20240823_023114.png",
             "group": "Hindi",
             "stream_url": "http://live.balajibroadband.com:3500/live/471.m3u8"
+        },
+        {
+            "name": "Sony Sab HD",
+            "logo": "https://i.postimg.cc/442mfGNp/20250529-132607.png",
+            "group": "Hindi",
+            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009248",
+            "referer": "https://techandeat.online"
         },
         {
             "name": "Star Bharat HD",
@@ -2505,12 +2546,6 @@
             "logo": "https://i.postimg.cc/502gHPf7/POGO1664977122.jpg",
             "group": "Kids",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8"
-        },
-        {
-            "name": "Sonic Bangla",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
-            "group": "Kids",
-            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
