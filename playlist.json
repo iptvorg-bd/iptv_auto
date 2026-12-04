@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 476,
+    "total_channels": 462,
     "status": "success",
     "channels": [
         {
@@ -104,13 +104,6 @@
             "logo": "https://i.postimg.cc/tTWQLhTr/20250529-104243.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
-        },
-        {
-            "name": "Bangla TV",
-            "logo": "https://i.imgur.com/DLGjTfI.png",
-            "group": "Bangla",
-            "stream_url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8",
-            "user_agent": "oxoo/1.3.9.d (Linux;Android 7.1.2) ExoPlayerLib/2.14.1"
         },
         {
             "name": "BANGLA VISION",
@@ -1630,38 +1623,10 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/15.m3u8"
         },
         {
-            "name": "Sony Ten 1",
-            "logo": "https://i.postimg.cc/cH2Cc7zX/20250529-122631.png",
-            "group": "Sports",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009276",
-            "referer": "https://techandeat.online"
-        },
-        {
-            "name": "Sony Ten 2",
-            "logo": "https://i.postimg.cc/x12k7R1Z/20250529-122855.png",
-            "group": "Sports",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009277",
-            "referer": "https://techandeat.online"
-        },
-        {
-            "name": "Sony Ten 3",
-            "logo": "https://i.postimg.cc/vH9g3jb9/20250529-123011.png",
-            "group": "Sports",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009278",
-            "referer": "https://techandeat.online"
-        },
-        {
             "name": "Sony Ten 3",
             "logo": "https://i.ibb.co.com/rfbqJxMh/Sony-Sports-Ten-3.webp",
             "group": "Sports",
             "stream_url": "http://103.89.248.130:8082/sony-ten3/index.m3u8"
-        },
-        {
-            "name": "Sony Ten 5",
-            "logo": "https://i.postimg.cc/kMLRN93q/20250529-123147.png",
-            "group": "Sports",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009275",
-            "referer": "https://techandeat.online"
         },
         {
             "name": "Star Sports 1",
@@ -1804,22 +1769,10 @@
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         },
         {
-            "name": "TNT Sports 1",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2505/index.m3u8"
-        },
-        {
             "name": "TNT SPORTS 1 HD",
             "logo": "https://i.postimg.cc/zvdkSTXs/TNT-Sports-1.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/27.m3u8"
-        },
-        {
-            "name": "TNT Sports 2",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2506/index.m3u8"
         },
         {
             "name": "TNT SPORTS 2 HD",
@@ -1828,22 +1781,10 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/28.m3u8"
         },
         {
-            "name": "TNT Sports 3",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/6564/index.m3u8"
-        },
-        {
             "name": "TNT SPORTS 3 HD",
             "logo": "https://i.postimg.cc/Wp9my6s3/TNT-Sports-3.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/29.m3u8"
-        },
-        {
-            "name": "TNT Sports 4",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/19054/index.m3u8"
         },
         {
             "name": "TSN 1",
@@ -2133,16 +2074,21 @@
         },
         {
             "name": "Sony Max",
-            "logo": "https://i.postimg.cc/zX9vhkhB/20250529-131834.png",
+            "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
             "group": "Hindi Movie",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009249",
-            "referer": "https://techandeat.online"
+            "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
         },
         {
             "name": "Sony Max",
             "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
             "group": "Hindi Movie",
-            "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
+            "stream_url": "http://live.balajibroadband.com:3500/live/483.m3u8"
+        },
+        {
+            "name": "Sony Max",
+            "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/476.m3u8"
         },
         {
             "name": "Sony Max 1",
@@ -2151,24 +2097,10 @@
             "stream_url": "http://live.balajibroadband.com:3500/live/3418.m3u8"
         },
         {
-            "name": "Sony Max 2",
-            "logo": "https://i.postimg.cc/KYbYqvJh/20250529-132238.png",
-            "group": "Hindi Movie",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000044878",
-            "referer": "https://techandeat.online"
-        },
-        {
             "name": "Sony Max HD",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_max_hd.png",
             "group": "Hindi Movie",
             "stream_url": "http://103.135.253.32:8080/Sony-Max-HD/index.m3u8"
-        },
-        {
-            "name": "Sony Max HD",
-            "logo": "https://i.postimg.cc/zX9vhkhB/20250529-131834.png",
-            "group": "Hindi Movie",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009247",
-            "referer": "https://techandeat.online"
         },
         {
             "name": "SONY MAX HD",
@@ -2177,11 +2109,10 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8"
         },
         {
-            "name": "Sony Wah",
-            "logo": "https://i.postimg.cc/vH1DDKck/20250529-132424.png",
+            "name": "Sony WAH",
+            "logo": "https://dtil.tmsimg.com/assets/s157974_ld_h15_aa.png?lock=720x540",
             "group": "Hindi Movie",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009253",
-            "referer": "https://techandeat.online"
+            "stream_url": "http://live.balajibroadband.com:3500/live/1393.m3u8"
         },
         {
             "name": "Star Gold HD",
@@ -2290,19 +2221,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_2.png",
             "group": "English Movie",
             "stream_url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8"
-        },
-        {
-            "name": "Movies Now",
-            "logo": "https://i.postimg.cc/pLWxtpML/20260402-212201.png",
-            "group": "English Movie",
-            "stream_url": "http://27.124.71.27/Movies_Now/index.m3u8"
-        },
-        {
-            "name": "Sony Pix",
-            "logo": "https://i.postimg.cc/yYTkD4Z5/20251222-213710.png",
-            "group": "English Movie",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009258",
-            "referer": "https://techandeat.online"
         },
         {
             "name": "Sony Pix",
@@ -2467,24 +2385,10 @@
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/144.ts"
         },
         {
-            "name": "Sony Pal",
-            "logo": "https://i.postimg.cc/rsHmQ1Yf/20250529-132755.png",
-            "group": "Hindi",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009273",
-            "referer": "https://techandeat.online"
-        },
-        {
             "name": "Sony SAB",
             "logo": "https://i.postimg.cc/Gpz6FLrP/20240823_023114.png",
             "group": "Hindi",
             "stream_url": "http://live.balajibroadband.com:3500/live/471.m3u8"
-        },
-        {
-            "name": "Sony Sab HD",
-            "logo": "https://i.postimg.cc/442mfGNp/20250529-132607.png",
-            "group": "Hindi",
-            "stream_url": "https://techandeat.online/sliv/stream.m3u8?id=1000009248",
-            "referer": "https://techandeat.online"
         },
         {
             "name": "Star Bharat HD",
