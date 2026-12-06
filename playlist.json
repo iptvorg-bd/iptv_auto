@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 444,
+    "total_channels": 448,
     "status": "success",
     "channels": [
         {
@@ -943,6 +943,12 @@
             "name": "My TV",
             "logo": "https://i.imgur.com/475qK5T.png",
             "group": "Bangla",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
+        },
+        {
+            "name": "My TV",
+            "logo": "https://i.imgur.com/475qK5T.png",
+            "group": "Bangla",
             "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/tracks-v1a1/mono.m3u8"
         },
         {
@@ -1314,12 +1320,6 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8"
         },
         {
-            "name": "Astro Cricbuzz",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
-        },
-        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -1530,6 +1530,12 @@
             "name": "Sky Sports Cricket HD",
             "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
             "group": "Sports",
+            "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/7343/index.m3u8"
+        },
+        {
+            "name": "Sky Sports Cricket HD",
+            "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
+            "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/7343/index.m3u8"
         },
         {
@@ -1537,6 +1543,12 @@
             "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5039/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS PREMIER LEAGUE",
+            "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
+            "group": "Sports",
+            "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/5042/index.m3u8"
         },
         {
             "name": "SKY SPORTS PREMIER LEAGUE",
@@ -1561,12 +1573,6 @@
             "logo": "https://i.postimg.cc/SxTMdNrB/Sony-Ten-3-HD.jpg",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8"
-        },
-        {
-            "name": "Sony Sports Ten 3 HD Hindi",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
             "name": "SONY SPORTS TEN 5 HD",
@@ -1935,6 +1941,18 @@
             "stream_url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8"
         },
         {
+            "name": "Colors Cineplex Bollywood",
+            "logo": "https://i.imgur.com/EbHSQAJ.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1763.m3u8"
+        },
+        {
+            "name": "Colors Cineplex Superhit",
+            "logo": "https://i.imgur.com/79g2kMA.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1450.m3u8"
+        },
+        {
             "name": "Goldmines",
             "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Goldmines%20Logo_Transparent.png",
             "group": "Hindi Movie",
@@ -2019,6 +2037,12 @@
             "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
         },
         {
+            "name": "Sony Max 1",
+            "logo": "https://i.postimg.cc/251DGH5w/20260930-231736.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/3418.m3u8"
+        },
+        {
             "name": "Sony Max HD",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_max_hd.png",
             "group": "Hindi Movie",
@@ -2031,6 +2055,12 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/50.m3u8"
         },
         {
+            "name": "Sony WAH",
+            "logo": "https://dtil.tmsimg.com/assets/s157974_ld_h15_aa.png?lock=720x540",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1393.m3u8"
+        },
+        {
             "name": "Star Gold HD",
             "logo": "https://i.postimg.cc/PqN0KF2M/20251202-090224.png",
             "group": "Hindi Movie",
@@ -2041,12 +2071,6 @@
             "logo": "https://i.postimg.cc/4xdM5tT7/20260402-210758.png",
             "group": "Hindi Movie",
             "stream_url": "http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox"
-        },
-        {
-            "name": "Star Gold Thrills",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_gold_thrills.png",
-            "group": "Hindi Movie",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts"
         },
         {
             "name": "Zee Action",
@@ -2137,12 +2161,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hbo_2.png",
             "group": "English Movie",
             "stream_url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8"
-        },
-        {
-            "name": "Movies Now",
-            "logo": "https://i.postimg.cc/pLWxtpML/20260402-212201.png",
-            "group": "English Movie",
-            "stream_url": "http://27.124.71.27/Movies_Now/index.m3u8"
         },
         {
             "name": "Star Maa Movies",
@@ -2583,6 +2601,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_e24.png",
             "group": "Music",
             "stream_url": "https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8"
+        },
+        {
+            "name": "Mastiii",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mastiii.png",
+            "group": "Music",
+            "stream_url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8"
         },
         {
             "name": "MTV",
