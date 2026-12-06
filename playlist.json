@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 457,
+    "total_channels": 465,
     "status": "success",
     "channels": [
         {
@@ -407,6 +407,12 @@
             "name": "Colors Bangla",
             "logo": "https://dtil.tmsimg.com/assets/s157577_ld_h15_aa.png?lock=720x540",
             "group": "Bangla",
+            "stream_url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8"
+        },
+        {
+            "name": "Colors Bangla",
+            "logo": "https://dtil.tmsimg.com/assets/s157577_ld_h15_aa.png?lock=720x540",
+            "group": "Bangla",
             "stream_url": "http://live.balajibroadband.com:3500/live/756.m3u8"
         },
         {
@@ -420,6 +426,12 @@
             "logo": "https://dtil.tmsimg.com/assets/s142748_ld_h15_aa.png?lock=720x540",
             "group": "Bangla",
             "stream_url": "http://live.balajibroadband.com:3500/live/1657.m3u8"
+        },
+        {
+            "name": "Colors Bangla HD",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_hd.png",
+            "group": "Bangla",
+            "stream_url": "https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8"
         },
         {
             "name": "Colors Bangla HD",
@@ -880,12 +892,6 @@
             "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
         },
         {
-            "name": "Me Tv",
-            "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
-            "group": "Bangla",
-            "stream_url": "https://iptvbd.live/metv1080/1080.m3u8"
-        },
-        {
             "name": "Mohona TV",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mohona_tv.svg",
             "group": "Bangla",
@@ -1230,6 +1236,12 @@
             "stream_url": "http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/8540.ts"
         },
         {
+            "name": "Star Jalsha",
+            "logo": "https://dtil.tmsimg.com/assets/s143819_ld_h15_aa.png?lock=720x540",
+            "group": "Bangla",
+            "stream_url": "https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8"
+        },
+        {
             "name": "Star Jalsha HD",
             "logo": "https://i.postimg.cc/hvRgj26W/20250529-105408.png",
             "group": "Bangla",
@@ -1297,9 +1309,21 @@
         },
         {
             "name": "Zee Bangla HD",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_bangla.png",
+            "group": "Bangla",
+            "stream_url": "https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-hd-2/index.m3u8"
+        },
+        {
+            "name": "Zee Bangla HD",
             "logo": "https://i.postimg.cc/ry5MbLR8/20250529-105712.png",
             "group": "Bangla",
             "stream_url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8"
+        },
+        {
+            "name": "Zee Bangla HD",
+            "logo": "https://i.postimg.cc/5tjSrbLS/20240822-231445.png",
+            "group": "Bangla",
+            "stream_url": "https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8"
         },
         {
             "name": "A Sports HD",
@@ -1819,6 +1843,12 @@
             "stream_url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
         },
         {
+            "name": "Al Sunnah TV",
+            "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive.jpg",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/sunnah/playlist.m3u8"
+        },
+        {
             "name": "BAHRAIN QURAN",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png",
             "group": "Islamic TV",
@@ -1913,6 +1943,18 @@
             "logo": "https://i.imgur.com/79g2kMA.png",
             "group": "Islamic TV",
             "stream_url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
+        },
+        {
+            "name": "Sunnah",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a7/Saudi_Sunnah_TV_2020.png",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8"
+        },
+        {
+            "name": "Sunnah TV",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a7/Saudi_Sunnah_TV_2020.png",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8?v=1"
         },
         {
             "name": "& Pictures",
@@ -2481,6 +2523,12 @@
             "logo": "https://i.postimg.cc/502gHPf7/POGO1664977122.jpg",
             "group": "Kids",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8"
+        },
+        {
+            "name": "Sonic Bangla",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
+            "group": "Kids",
+            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
