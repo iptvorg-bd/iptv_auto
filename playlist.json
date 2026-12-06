@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 448,
+    "total_channels": 457,
     "status": "success",
     "channels": [
         {
@@ -407,7 +407,7 @@
             "name": "Colors Bangla",
             "logo": "https://dtil.tmsimg.com/assets/s157577_ld_h15_aa.png?lock=720x540",
             "group": "Bangla",
-            "stream_url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8"
+            "stream_url": "http://live.balajibroadband.com:3500/live/756.m3u8"
         },
         {
             "name": "Colors Bangla Cinema",
@@ -416,10 +416,10 @@
             "stream_url": "http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=sbox"
         },
         {
-            "name": "Colors Bangla HD",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_hd.png",
+            "name": "Colors Bangla Cinema",
+            "logo": "https://dtil.tmsimg.com/assets/s142748_ld_h15_aa.png?lock=720x540",
             "group": "Bangla",
-            "stream_url": "https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8"
+            "stream_url": "http://live.balajibroadband.com:3500/live/1657.m3u8"
         },
         {
             "name": "Colors Bangla HD",
@@ -726,6 +726,12 @@
             "logo": "https://static.wikia.nocookie.net/logopedia/images/8/85/News18_Bangla1.svg/",
             "group": "Bangla",
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
+        },
+        {
+            "name": "IN | R Plus News",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
         },
         {
             "name": "IN | Republic Bangla",
@@ -1085,6 +1091,12 @@
         },
         {
             "name": "R Plus Gold",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
+        },
+        {
+            "name": "R Plus Gold",
             "logo": "https://i.postimg.cc/P5GdL9Q7/RPlus-Gold-logo-(2013).webp",
             "group": "Bangla",
             "stream_url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8"
@@ -1218,12 +1230,6 @@
             "stream_url": "http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/8540.ts"
         },
         {
-            "name": "Star Jalsha",
-            "logo": "https://dtil.tmsimg.com/assets/s143819_ld_h15_aa.png?lock=720x540",
-            "group": "Bangla",
-            "stream_url": "https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8"
-        },
-        {
             "name": "Star Jalsha HD",
             "logo": "https://i.postimg.cc/hvRgj26W/20250529-105408.png",
             "group": "Bangla",
@@ -1291,21 +1297,9 @@
         },
         {
             "name": "Zee Bangla HD",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_bangla.png",
-            "group": "Bangla",
-            "stream_url": "https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-hd-2/index.m3u8"
-        },
-        {
-            "name": "Zee Bangla HD",
             "logo": "https://i.postimg.cc/ry5MbLR8/20250529-105712.png",
             "group": "Bangla",
             "stream_url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8"
-        },
-        {
-            "name": "Zee Bangla HD",
-            "logo": "https://i.postimg.cc/5tjSrbLS/20240822-231445.png",
-            "group": "Bangla",
-            "stream_url": "https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8"
         },
         {
             "name": "A Sports HD",
@@ -1318,6 +1312,12 @@
             "logo": "https://i.postimg.cc/HncZYhLk/A-Sports.png",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8"
+        },
+        {
+            "name": "Astro Cricbuzz",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
         },
         {
             "name": "BeiN Sports 1",
@@ -1573,6 +1573,12 @@
             "logo": "https://i.postimg.cc/SxTMdNrB/Sony-Ten-3-HD.jpg",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8"
+        },
+        {
+            "name": "Sony Sports Ten 3 HD Hindi",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
             "name": "SONY SPORTS TEN 5 HD",
@@ -1867,6 +1873,12 @@
             "stream_url": "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8"
         },
         {
+            "name": "QURAN",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/quran/playlist.m3u8"
+        },
+        {
             "name": "Quran",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_17ed47c6328295747a22ccdc939f9f0c_playmist_quran_400x400.jpg",
             "group": "Islamic TV",
@@ -2037,6 +2049,18 @@
             "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
         },
         {
+            "name": "Sony Max",
+            "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/483.m3u8"
+        },
+        {
+            "name": "Sony Max",
+            "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/476.m3u8"
+        },
+        {
             "name": "Sony Max 1",
             "logo": "https://i.postimg.cc/251DGH5w/20260930-231736.png",
             "group": "Hindi Movie",
@@ -2071,6 +2095,12 @@
             "logo": "https://i.postimg.cc/4xdM5tT7/20260402-210758.png",
             "group": "Hindi Movie",
             "stream_url": "http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox"
+        },
+        {
+            "name": "Star Gold Thrills",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_gold_thrills.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts"
         },
         {
             "name": "Zee Action",
@@ -2163,6 +2193,18 @@
             "stream_url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8"
         },
         {
+            "name": "Movies Now",
+            "logo": "https://i.postimg.cc/pLWxtpML/20260402-212201.png",
+            "group": "English Movie",
+            "stream_url": "http://27.124.71.27/Movies_Now/index.m3u8"
+        },
+        {
+            "name": "Sony Pix",
+            "logo": "https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540",
+            "group": "English Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/762.m3u8"
+        },
+        {
             "name": "Star Maa Movies",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_maa_movies.png",
             "group": "English Movie",
@@ -2215,6 +2257,12 @@
             "logo": "https://i.postimg.cc/pdy3k1qZ/20251202-090150.png",
             "group": "Hindi",
             "stream_url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8"
+        },
+        {
+            "name": "Colors",
+            "logo": "https://i.postimg.cc/F1t6r1gv/20240823_023247.png",
+            "group": "Hindi",
+            "stream_url": "http://live.balajibroadband.com:3500/live/144.m3u8"
         },
         {
             "name": "Colors Rishtey Americas",
@@ -2311,6 +2359,12 @@
             "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/-y50-JQBv9knK3AHLzSn/posters/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp",
             "group": "Hindi",
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/144.ts"
+        },
+        {
+            "name": "Sony SAB",
+            "logo": "https://i.postimg.cc/Gpz6FLrP/20240823_023114.png",
+            "group": "Hindi",
+            "stream_url": "http://live.balajibroadband.com:3500/live/471.m3u8"
         },
         {
             "name": "Star Bharat HD",
@@ -2411,6 +2465,12 @@
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         },
         {
+            "name": "Nick Bangla",
+            "logo": "https://i.postimg.cc/4dQCpzTm/20250630-050342.png",
+            "group": "Kids",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
+        },
+        {
             "name": "NICK BANGLA",
             "logo": "https://i.postimg.cc/9XvQFHny/Nick-Bangla.jpg",
             "group": "Kids",
@@ -2421,12 +2481,6 @@
             "logo": "https://i.postimg.cc/502gHPf7/POGO1664977122.jpg",
             "group": "Kids",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/56.m3u8"
-        },
-        {
-            "name": "Sonic Bangla",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
-            "group": "Kids",
-            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
