@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 465,
+    "total_channels": 463,
     "status": "success",
     "channels": [
         {
@@ -892,6 +892,12 @@
             "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
         },
         {
+            "name": "Me Tv",
+            "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
+            "group": "Bangla",
+            "stream_url": "https://iptvbd.live/metv1080/1080.m3u8"
+        },
+        {
             "name": "Mohona TV",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mohona_tv.svg",
             "group": "Bangla",
@@ -1338,12 +1344,6 @@
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/17.m3u8"
         },
         {
-            "name": "Astro Cricbuzz",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
-        },
-        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -1597,12 +1597,6 @@
             "logo": "https://i.postimg.cc/SxTMdNrB/Sony-Ten-3-HD.jpg",
             "group": "Sports",
             "stream_url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/14.m3u8"
-        },
-        {
-            "name": "Sony Sports Ten 3 HD Hindi",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
             "name": "SONY SPORTS TEN 5 HD",
@@ -2137,12 +2131,6 @@
             "logo": "https://i.postimg.cc/4xdM5tT7/20260402-210758.png",
             "group": "Hindi Movie",
             "stream_url": "http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox"
-        },
-        {
-            "name": "Star Gold Thrills",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_gold_thrills.png",
-            "group": "Hindi Movie",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts"
         },
         {
             "name": "Zee Action",
