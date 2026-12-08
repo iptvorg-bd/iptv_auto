@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 403,
+    "total_channels": 400,
     "status": "success",
     "channels": [
         {
@@ -20,6 +20,12 @@
             "logo": "https://i.postimg.cc/yYV4b3zP/20250529-103431.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8"
+        },
+        {
+            "name": "Ananda TV",
+            "logo": "https://i.imgur.com/jkbo7Qe.png",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
         },
         {
             "name": "Ananda TV",
@@ -407,7 +413,7 @@
             "name": "Colors Bangla HD",
             "logo": "https://i.postimg.cc/HLdjn6zR/20250602-220804.png",
             "group": "Bangla",
-            "stream_url": "http://live.balajibroadband.com:3500/live/1369.m3u8"
+            "stream_url": "https://bdix.sm-iptv.xyz/@sm_iptv_bd/colors_bangla_hd/index.m3u8"
         },
         {
             "name": "Colors Bangla HD",
@@ -678,12 +684,6 @@
             "logo": "https://static.wikia.nocookie.net/logopedia/images/8/85/News18_Bangla1.svg/",
             "group": "Bangla",
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
-        },
-        {
-            "name": "IN | R Plus News",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
-            "group": "Bangla",
-            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
         },
         {
             "name": "IN | Republic Bangla",
@@ -1013,12 +1013,6 @@
         },
         {
             "name": "R Plus Gold",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
-            "group": "Bangla",
-            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "R Plus Gold",
             "logo": "https://i.postimg.cc/P5GdL9Q7/RPlus-Gold-logo-(2013).webp",
             "group": "Bangla",
             "stream_url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8"
@@ -1065,6 +1059,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sa_tv_hd.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8"
+        },
+        {
+            "name": "Sangeet Bangla",
+            "logo": "https://i.postimg.cc/pdddb1bs/20250529-120025.png",
+            "group": "Bangla",
+            "stream_url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
         },
         {
             "name": "Sangeet Bangla",
@@ -1272,12 +1272,6 @@
             "stream_url": "http://103.135.253.32:8080/Ten-Sports/tracks-v1a1/mono.m3u8"
         },
         {
-            "name": "DAZN LaLiga HD",
-            "logo": "https://i.ibb.co.com/CpfVC7xc/images.png",
-            "group": "Sports",
-            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31856/index.m3u8"
-        },
-        {
             "name": "Dubai Sports 1",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
             "group": "Sports",
@@ -1322,12 +1316,6 @@
             "stream_url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8"
         },
         {
-            "name": "M+ LaLiga HD",
-            "logo": "https://i.ibb.co.com/7dd0RGhB/images-1.png",
-            "group": "Sports",
-            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8"
-        },
-        {
             "name": "MIXER | NBC Sports",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_nbc_sports.png",
             "group": "Sports",
@@ -1350,6 +1338,13 @@
             "logo": "https://i.imgur.com/CPm6GHA.png",
             "group": "Sports",
             "stream_url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8"
+        },
+        {
+            "name": "Sky Sports Cricket",
+            "logo": "https://i.postimg.cc/4NyDyTLY/Gemini-Generated-Image-ywt7duywt7duywt7.jpg",
+            "group": "Sports",
+            "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+            "referer": "Mozila"
         },
         {
             "name": "Sky Sports Cricket HD",
@@ -1536,12 +1531,6 @@
             "stream_url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
         },
         {
-            "name": "Al Sunnah TV",
-            "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive.jpg",
-            "group": "Islamic TV",
-            "stream_url": "http://m.live.net.sa:1935/live/sunnah/playlist.m3u8"
-        },
-        {
             "name": "BAHRAIN QURAN",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png",
             "group": "Islamic TV",
@@ -1636,18 +1625,6 @@
             "logo": "https://i.imgur.com/79g2kMA.png",
             "group": "Islamic TV",
             "stream_url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
-        },
-        {
-            "name": "Sunnah",
-            "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a7/Saudi_Sunnah_TV_2020.png",
-            "group": "Islamic TV",
-            "stream_url": "http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8"
-        },
-        {
-            "name": "Sunnah TV",
-            "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a7/Saudi_Sunnah_TV_2020.png",
-            "group": "Islamic TV",
-            "stream_url": "http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8?v=1"
         },
         {
             "name": "& Pictures",
@@ -2100,6 +2077,12 @@
             "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00260HWS.png?lock=720x540",
             "group": "Hindi",
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/203.ts"
+        },
+        {
+            "name": "Zee TV",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_tv.png",
+            "group": "Hindi",
+            "stream_url": "http://41.205.93.154/ZEE-TV/index.m3u8"
         },
         {
             "name": "Zee TV HD",
