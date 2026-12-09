@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 402,
+    "total_channels": 398,
     "status": "success",
     "channels": [
         {
@@ -304,12 +304,6 @@
             "logo": "https://i.postimg.cc/pVq6vZYV/20250729-030034.png",
             "group": "Bangla",
             "stream_url": "https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8"
-        },
-        {
-            "name": "Channel 9",
-            "logo": "https://i.imgur.com/Xf5YuoE.png",
-            "group": "Bangla",
-            "stream_url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/434.ts"
         },
         {
             "name": "Channel 9",
@@ -686,12 +680,6 @@
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
         },
         {
-            "name": "IN | R Plus News",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
-            "group": "Bangla",
-            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
-        },
-        {
             "name": "IN | Republic Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
             "group": "Bangla",
@@ -1019,12 +1007,6 @@
         },
         {
             "name": "R Plus Gold",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
-            "group": "Bangla",
-            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "R Plus Gold",
             "logo": "https://i.postimg.cc/P5GdL9Q7/RPlus-Gold-logo-(2013).webp",
             "group": "Bangla",
             "stream_url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8"
@@ -1284,6 +1266,12 @@
             "stream_url": "http://103.135.253.32:8080/Ten-Sports/tracks-v1a1/mono.m3u8"
         },
         {
+            "name": "DAZN LaLiga HD",
+            "logo": "https://i.ibb.co.com/CpfVC7xc/images.png",
+            "group": "Sports",
+            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31856/index.m3u8"
+        },
+        {
             "name": "Dubai Sports 1",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
             "group": "Sports",
@@ -1328,6 +1316,12 @@
             "stream_url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8"
         },
         {
+            "name": "M+ LaLiga HD",
+            "logo": "https://i.ibb.co.com/7dd0RGhB/images-1.png",
+            "group": "Sports",
+            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8"
+        },
+        {
             "name": "MIXER | NBC Sports",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_nbc_sports.png",
             "group": "Sports",
@@ -1362,12 +1356,6 @@
             "name": "Sky Sports Cricket HD",
             "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
             "group": "Sports",
-            "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/7343/index.m3u8"
-        },
-        {
-            "name": "Sky Sports Cricket HD",
-            "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
-            "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/7343/index.m3u8"
         },
         {
@@ -1375,12 +1363,6 @@
             "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5039/index.m3u8"
-        },
-        {
-            "name": "SKY SPORTS PREMIER LEAGUE",
-            "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
-            "group": "Sports",
-            "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/5042/index.m3u8"
         },
         {
             "name": "SKY SPORTS PREMIER LEAGUE",
@@ -1595,12 +1577,6 @@
             "logo": "https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg",
             "group": "Islamic TV",
             "stream_url": "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8"
-        },
-        {
-            "name": "QURAN",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png",
-            "group": "Islamic TV",
-            "stream_url": "http://m.live.net.sa:1935/live/quran/playlist.m3u8"
         },
         {
             "name": "Quran",
