@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 415,
+    "total_channels": 428,
     "status": "success",
     "channels": [
         {
@@ -128,13 +128,6 @@
             "logo": "https://i.imgur.com/DLGjTfI.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
-        },
-        {
-            "name": "Bangla TV",
-            "logo": "https://i.imgur.com/DLGjTfI.png",
-            "group": "Bangla",
-            "stream_url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8",
-            "user_agent": "oxoo/1.3.9.d (Linux;Android 7.1.2) ExoPlayerLib/2.14.1"
         },
         {
             "name": "BANGLA VISION",
@@ -449,10 +442,22 @@
             "stream_url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8"
         },
         {
+            "name": "Colors Bangla",
+            "logo": "https://dtil.tmsimg.com/assets/s157577_ld_h15_aa.png?lock=720x540",
+            "group": "Bangla",
+            "stream_url": "http://live.balajibroadband.com:3500/live/756.m3u8"
+        },
+        {
             "name": "Colors Bangla Cinema",
             "logo": "https://i.postimg.cc/13pfykGD/20250602-220936.png",
             "group": "Bangla",
             "stream_url": "http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox"
+        },
+        {
+            "name": "Colors Bangla Cinema",
+            "logo": "https://dtil.tmsimg.com/assets/s142748_ld_h15_aa.png?lock=720x540",
+            "group": "Bangla",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1657.m3u8"
         },
         {
             "name": "Colors Bangla HD",
@@ -1822,6 +1827,18 @@
             "stream_url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8"
         },
         {
+            "name": "Colors Cineplex Bollywood",
+            "logo": "https://i.imgur.com/EbHSQAJ.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1763.m3u8"
+        },
+        {
+            "name": "Colors Cineplex Superhit",
+            "logo": "https://i.imgur.com/79g2kMA.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1450.m3u8"
+        },
+        {
             "name": "Goldmines",
             "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Goldmines%20Logo_Transparent.png",
             "group": "Hindi Movie",
@@ -1906,10 +1923,34 @@
             "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
         },
         {
+            "name": "Sony Max",
+            "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/483.m3u8"
+        },
+        {
+            "name": "Sony Max",
+            "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/476.m3u8"
+        },
+        {
+            "name": "Sony Max 1",
+            "logo": "https://i.postimg.cc/251DGH5w/20260930-231736.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/3418.m3u8"
+        },
+        {
             "name": "Sony Max HD",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_max_hd.png",
             "group": "Hindi Movie",
             "stream_url": "http://103.135.253.32:8080/Sony-Max-HD/index.m3u8"
+        },
+        {
+            "name": "Sony WAH",
+            "logo": "https://dtil.tmsimg.com/assets/s157974_ld_h15_aa.png?lock=720x540",
+            "group": "Hindi Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1393.m3u8"
         },
         {
             "name": "Star Gold HD",
@@ -2026,6 +2067,12 @@
             "stream_url": "http://27.124.71.27/Movies_Now/index.m3u8"
         },
         {
+            "name": "Sony Pix",
+            "logo": "https://dtil.tmsimg.com/assets/s143803_ld_h15_aa.png?lock=720x540",
+            "group": "English Movie",
+            "stream_url": "http://live.balajibroadband.com:3500/live/762.m3u8"
+        },
+        {
             "name": "Star Maa Movies",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_maa_movies.png",
             "group": "English Movie",
@@ -2072,6 +2119,12 @@
             "logo": "https://i.postimg.cc/pdy3k1qZ/20251202-090150.png",
             "group": "Hindi",
             "stream_url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8"
+        },
+        {
+            "name": "Colors",
+            "logo": "https://i.postimg.cc/F1t6r1gv/20240823_023247.png",
+            "group": "Hindi",
+            "stream_url": "http://live.balajibroadband.com:3500/live/144.m3u8"
         },
         {
             "name": "Colors Rishtey Americas",
@@ -2158,6 +2211,24 @@
             "stream_url": "http://38.96.178.205/SONYHD/index.m3u8"
         },
         {
+            "name": "Sony Entertainment TV",
+            "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/-y50-JQBv9knK3AHLzSn/posters/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp",
+            "group": "Hindi",
+            "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/144.ts"
+        },
+        {
+            "name": "Sony Entertainment TV",
+            "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/-y50-JQBv9knK3AHLzSn/posters/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp",
+            "group": "Hindi",
+            "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/144.ts"
+        },
+        {
+            "name": "Sony SAB",
+            "logo": "https://i.postimg.cc/Gpz6FLrP/20240823_023114.png",
+            "group": "Hindi",
+            "stream_url": "http://live.balajibroadband.com:3500/live/471.m3u8"
+        },
+        {
             "name": "Star Bharat HD",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_bharat.png",
             "group": "Hindi",
@@ -2236,6 +2307,12 @@
             "stream_url": "https://tvsen7.aynaott.com/disney/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+        },
+        {
+            "name": "Nick Bangla",
+            "logo": "https://i.postimg.cc/4dQCpzTm/20250630-050342.png",
+            "group": "Kids",
+            "stream_url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
         },
         {
             "name": "Sonic Bangla",
