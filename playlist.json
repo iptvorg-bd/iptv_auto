@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 428,
+    "total_channels": 431,
     "status": "success",
     "channels": [
         {
@@ -130,6 +130,13 @@
             "stream_url": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
         },
         {
+            "name": "Bangla TV",
+            "logo": "https://i.imgur.com/DLGjTfI.png",
+            "group": "Bangla",
+            "stream_url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8",
+            "user_agent": "oxoo/1.3.9.d (Linux;Android 7.1.2) ExoPlayerLib/2.14.1"
+        },
+        {
             "name": "BANGLA VISION",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bangla_vision.png",
             "group": "Bangla",
@@ -188,12 +195,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_independent_television.png",
             "group": "Bangla",
             "stream_url": "http://103.135.253.32:8080/Indipendent/index.m3u8"
-        },
-        {
-            "name": "BD | Jago News 24",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_jago_news_24.webp",
-            "group": "Bangla",
-            "stream_url": "https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8"
         },
         {
             "name": "BD | JAMUNA TV",
@@ -1462,6 +1463,12 @@
             "stream_url": "https://nhl-firetv.amagi.tv/playlist.m3u8"
         },
         {
+            "name": "PTV Sports",
+            "logo": "https://i.imgur.com/CPm6GHA.png",
+            "group": "Sports",
+            "stream_url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8"
+        },
+        {
             "name": "Sky Sports Cricket",
             "logo": "https://i.postimg.cc/4NyDyTLY/Gemini-Generated-Image-ywt7duywt7duywt7.jpg",
             "group": "Sports",
@@ -1505,10 +1512,31 @@
             "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
+            "name": "Sony Ten 1",
+            "logo": "https://i.postimg.cc/cH2Cc7zX/20250529-122631.png",
+            "group": "Sports",
+            "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8",
+            "referer": "https://techandeat.online"
+        },
+        {
+            "name": "Sony Ten 2",
+            "logo": "https://i.postimg.cc/x12k7R1Z/20250529-122855.png",
+            "group": "Sports",
+            "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8",
+            "referer": "https://techandeat.online"
+        },
+        {
             "name": "Sony Ten 3",
             "logo": "https://i.ibb.co.com/rfbqJxMh/Sony-Sports-Ten-3.webp",
             "group": "Sports",
             "stream_url": "http://103.89.248.130:8082/sony-ten3/index.m3u8"
+        },
+        {
+            "name": "Sony Ten 5",
+            "logo": "https://i.postimg.cc/kMLRN93q/20250529-123147.png",
+            "group": "Sports",
+            "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8",
+            "referer": "https://techandeat.online"
         },
         {
             "name": "Star Sports 1",
@@ -1574,7 +1602,7 @@
             "name": "T Sports HD",
             "logo": "https://i.postimg.cc/VL5yTtwr/20250707-141739.png",
             "group": "Sports",
-            "stream_url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8"
+            "stream_url": "https://tvsen5.aynaott.com/Tndtrtnudrnur/index.m3u8"
         },
         {
             "name": "T Sports HD",
@@ -1672,7 +1700,15 @@
             "name": "Willow Sports HD",
             "logo": "https://i.postimg.cc/qgfrNjFH/20250529-123654.png",
             "group": "Sports",
-            "stream_url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8"
+            "stream_url": "https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8"
+        },
+        {
+            "name": "Willow TV",
+            "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg",
+            "group": "Sports",
+            "stream_url": "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
+            "referer": "https://web.aynaott.com/",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         },
         {
             "name": "Al Quran Al Kareem TV",
@@ -1909,12 +1945,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mov_manoranjan_movies.png",
             "group": "Hindi Movie",
             "stream_url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "MOV | Shemaroo Bollywood 2",
-            "logo": "https://a.jsrdn.com/hls/23141/shemaroo-bollywood/logo_20240206_185308_68.png",
-            "group": "Hindi Movie",
-            "stream_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8"
         },
         {
             "name": "Sony Max",
@@ -2251,12 +2281,6 @@
             "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00260HWS.png?lock=720x540",
             "group": "Hindi",
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/203.ts"
-        },
-        {
-            "name": "Zee TV",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_tv.png",
-            "group": "Hindi",
-            "stream_url": "http://41.205.93.154/ZEE-TV/index.m3u8"
         },
         {
             "name": "Zee TV HD",
