@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 431,
+    "total_channels": 424,
     "status": "success",
     "channels": [
         {
@@ -195,6 +195,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_independent_television.png",
             "group": "Bangla",
             "stream_url": "http://103.135.253.32:8080/Indipendent/index.m3u8"
+        },
+        {
+            "name": "BD | Jago News 24",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_jago_news_24.webp",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8"
         },
         {
             "name": "BD | JAMUNA TV",
@@ -1208,13 +1214,6 @@
             "stream_url": "http://103.89.248.130:8082/SOMOY_TV/index.m3u8"
         },
         {
-            "name": "Sony Aath",
-            "logo": "https://i.postimg.cc/ZqgJkbLq/20250529-111438.png",
-            "group": "Bangla",
-            "stream_url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-            "referer": "https://techandeat.online"
-        },
-        {
             "name": "Star Jalsha",
             "logo": "https://dtil.tmsimg.com/assets/s143819_ld_h15_aa.png?lock=720x540",
             "group": "Bangla",
@@ -1261,18 +1260,6 @@
             "logo": "https://i.postimg.cc/y88mJsQC/20240823_020415.png",
             "group": "Bangla",
             "stream_url": "http://103.89.248.130:8082/sunbangla/index.m3u8"
-        },
-        {
-            "name": "Thikana",
-            "logo": "https://ui-avatars.com/api/?name=Thikana&background=17324d&color=ffffff&size=256&length=3&format=png",
-            "group": "Bangla",
-            "stream_url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8"
-        },
-        {
-            "name": "Thikana Television",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/thikana_television.png",
-            "group": "Bangla",
-            "stream_url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
         },
         {
             "name": "Zee 24 Ghanta",
@@ -1623,30 +1610,6 @@
             "stream_url": "https://tvsen6.aynaott.com/TntSports1HD/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-        },
-        {
-            "name": "TNT Sports 1",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2505/index.m3u8"
-        },
-        {
-            "name": "TNT Sports 2",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2506/index.m3u8"
-        },
-        {
-            "name": "TNT Sports 3",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/6564/index.m3u8"
-        },
-        {
-            "name": "TNT Sports 4",
-            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
-            "group": "Sports",
-            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/19054/index.m3u8"
         },
         {
             "name": "TSN 1",
@@ -2283,6 +2246,12 @@
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/203.ts"
         },
         {
+            "name": "Zee TV",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_tv.png",
+            "group": "Hindi",
+            "stream_url": "http://41.205.93.154/ZEE-TV/index.m3u8"
+        },
+        {
             "name": "Zee TV HD",
             "logo": "https://i.postimg.cc/x8BwX6QW/20240823_022929.png",
             "group": "Hindi",
@@ -2339,12 +2308,6 @@
             "stream_url": "http://live.balajibroadband.com:3500/live/1341.m3u8"
         },
         {
-            "name": "Sonic Bangla",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
-            "group": "Kids",
-            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
-        },
-        {
             "name": "0. Discovery Family",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/5/51/Discovery_Family.svg",
             "group": "Documentary & Info",
@@ -2397,12 +2360,6 @@
             "logo": "https://static.wikia.nocookie.net/logopedia/images/5/5b/History_TV18_HD_2022.png",
             "group": "Documentary & Info",
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8"
-        },
-        {
-            "name": "Nat Geo Wild",
-            "logo": "https://iptvx.one/picons/nat-geo-wild.png",
-            "group": "Documentary & Info",
-            "stream_url": "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8"
         },
         {
             "name": "Nat Geo Wild",
