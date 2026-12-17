@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 418,
+    "total_channels": 416,
     "status": "success",
     "channels": [
         {
@@ -1464,28 +1464,10 @@
             "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/7343/index.m3u8"
         },
         {
-            "name": "Sky Sports Cricket HD",
-            "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
-            "group": "Sports",
-            "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/7343/index.m3u8"
-        },
-        {
-            "name": "SKY SPORTS Mix HD",
-            "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
-            "group": "Sports",
-            "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5039/index.m3u8"
-        },
-        {
             "name": "SKY SPORTS PREMIER LEAGUE",
             "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
             "group": "Sports",
             "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/5042/index.m3u8"
-        },
-        {
-            "name": "SKY SPORTS PREMIER LEAGUE",
-            "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
-            "group": "Sports",
-            "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8"
         },
         {
             "name": "Sony Sports Ten 3 HD Hindi",
@@ -1831,6 +1813,12 @@
             "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/B4U-Kadak-BLACK-transparent.png",
             "group": "Hindi Movie",
             "stream_url": "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8"
+        },
+        {
+            "name": "B4U Movies",
+            "logo": "https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540",
+            "group": "Hindi Movie",
+            "stream_url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8"
         },
         {
             "name": "Colors Cineplex",
