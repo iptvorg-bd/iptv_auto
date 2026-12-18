@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 414,
+    "total_channels": 417,
     "status": "success",
     "channels": [
         {
@@ -1329,12 +1329,6 @@
             "stream_url": "https://tvsen7.aynaott.com/asports-bkp/index.m3u8"
         },
         {
-            "name": "Astro Cricbuzz",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
-        },
-        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -1389,6 +1383,12 @@
             "stream_url": "http://103.135.253.32:8080/Ten-Sports/tracks-v1a1/mono.m3u8"
         },
         {
+            "name": "DAZN LaLiga HD",
+            "logo": "https://i.ibb.co.com/CpfVC7xc/images.png",
+            "group": "Sports",
+            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31856/index.m3u8"
+        },
+        {
             "name": "Dubai Sports 1",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
             "group": "Sports",
@@ -1431,6 +1431,12 @@
             "logo": "https://i.imgur.com/V8hb6tJ.png",
             "group": "Sports",
             "stream_url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8"
+        },
+        {
+            "name": "M+ LaLiga HD",
+            "logo": "https://i.ibb.co.com/7dd0RGhB/images-1.png",
+            "group": "Sports",
+            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8"
         },
         {
             "name": "MIXER | NBC Sports",
@@ -1480,12 +1486,6 @@
             "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8"
-        },
-        {
-            "name": "Sony Sports Ten 3 HD Hindi",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
             "name": "Sony Ten 1",
@@ -1605,6 +1605,30 @@
             "stream_url": "https://tvsen6.aynaott.com/TntSports1HD/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+        },
+        {
+            "name": "TNT Sports 1",
+            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
+            "group": "Sports",
+            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2505/index.m3u8"
+        },
+        {
+            "name": "TNT Sports 2",
+            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
+            "group": "Sports",
+            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/2506/index.m3u8"
+        },
+        {
+            "name": "TNT Sports 3",
+            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
+            "group": "Sports",
+            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/6564/index.m3u8"
+        },
+        {
+            "name": "TNT Sports 4",
+            "logo": "https://commons.wikimedia.org/wiki/Special:Redirect/file/TNT_Sports_2024_vector_logo.svg",
+            "group": "Sports",
+            "stream_url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/19054/index.m3u8"
         },
         {
             "name": "TSN 1",
@@ -1915,12 +1939,6 @@
             "logo": "https://i.postimg.cc/4xdM5tT7/20260402-210758.png",
             "group": "Hindi Movie",
             "stream_url": "http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox"
-        },
-        {
-            "name": "Star Gold Thrills",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_gold_thrills.png",
-            "group": "Hindi Movie",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts"
         },
         {
             "name": "Zee Action",
