@@ -425,12 +425,6 @@
             "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8"
         },
         {
-            "name": "Channel S",
-            "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
-            "group": "Bangla",
-            "stream_url": "https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8"
-        },
-        {
             "name": "Channel S UK",
             "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
             "group": "Bangla",
@@ -815,6 +809,12 @@
             "stream_url": "https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8"
         },
         {
+            "name": "Jalsha Movies",
+            "logo": "https://dtil.tmsimg.com/assets/s143219_ld_h15_aa.png?lock=720x540",
+            "group": "Bangla",
+            "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/425.ts"
+        },
+        {
             "name": "Jalsha Movies HD",
             "logo": "https://i.postimg.cc/T2nGNxc8/20250707-053157.png",
             "group": "Bangla",
@@ -881,6 +881,12 @@
             "logo": "https://madanichannelbangla.tv/img/img/logo/b-logo.png",
             "group": "Bangla",
             "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
+        },
+        {
+            "name": "Me Tv",
+            "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
+            "group": "Bangla",
+            "stream_url": "https://iptvbd.live/metv1080/1080.m3u8"
         },
         {
             "name": "Mohona TV",
@@ -1386,12 +1392,6 @@
         },
         {
             "name": "ESPN",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn.svg",
-            "group": "Sports",
-            "stream_url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
-        },
-        {
-            "name": "ESPN",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_aa4e43db11b3d698b78989797debf18c_playmist_espn400x400.jpg",
             "group": "Sports",
             "stream_url": "https://tvsen5.aynaott.com/espn/index.m3u8"
@@ -1486,6 +1486,12 @@
             "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8"
+        },
+        {
+            "name": "Sony Sports Ten 3 HD Hindi",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
             "name": "Sony Ten 1",
@@ -1831,12 +1837,6 @@
             "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/B4U-Kadak-BLACK-transparent.png",
             "group": "Hindi Movie",
             "stream_url": "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8"
-        },
-        {
-            "name": "B4U Movies",
-            "logo": "https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540",
-            "group": "Hindi Movie",
-            "stream_url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8"
         },
         {
             "name": "Colors Cineplex",
