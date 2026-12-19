@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 414,
+    "total_channels": 415,
     "status": "success",
     "channels": [
         {
@@ -755,6 +755,12 @@
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
         },
         {
+            "name": "IN | R Plus News",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
+        },
+        {
             "name": "IN | Republic Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
             "group": "Bangla",
@@ -877,12 +883,6 @@
             "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
         },
         {
-            "name": "Me Tv",
-            "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
-            "group": "Bangla",
-            "stream_url": "https://iptvbd.live/metv1080/1080.m3u8"
-        },
-        {
             "name": "Mohona TV",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mohona_tv.svg",
             "group": "Bangla",
@@ -947,6 +947,12 @@
             "logo": "https://i.postimg.cc/HxGF4V2b/20250529-103226.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8"
+        },
+        {
+            "name": "My TV",
+            "logo": "https://i.imgur.com/475qK5T.png",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
         },
         {
             "name": "My TV",
@@ -1079,6 +1085,12 @@
             "logo": "https://i.imgur.com/1ztVXUi.png",
             "group": "Bangla",
             "stream_url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8?sid=RZNvDGQ64ECAC6SIlqJPeA"
+        },
+        {
+            "name": "R Plus Gold",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
         },
         {
             "name": "R Plus Gold",
@@ -1555,12 +1567,6 @@
             "logo": "https://i.postimg.cc/50ykjF9d/20250702-032238.png",
             "group": "Sports",
             "stream_url": "http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox"
-        },
-        {
-            "name": "Star Sports SL 2",
-            "logo": "https://i.postimg.cc/DzvFX06y/20251002-225947.png",
-            "group": "Sports",
-            "stream_url": "http://dsmqbfez.pardns.com/live/6CTB9BKG/4Q7Y9DFW/1470717.m3u8"
         },
         {
             "name": "T Sports",
