@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 417,
+    "total_channels": 418,
     "status": "success",
     "channels": [
         {
@@ -255,12 +255,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/boishakhi_tv.svg",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/tracks-v1a1/mono.ts.m3u8"
-        },
-        {
-            "name": "Boishakhi TV",
-            "logo": "https://i.imgur.com/gxL05Y4.png",
-            "group": "Bangla",
-            "stream_url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
         },
         {
             "name": "Boishakhi TV",
@@ -821,12 +815,6 @@
             "stream_url": "https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8"
         },
         {
-            "name": "Jalsha Movies",
-            "logo": "https://dtil.tmsimg.com/assets/s143219_ld_h15_aa.png?lock=720x540",
-            "group": "Bangla",
-            "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/425.ts"
-        },
-        {
             "name": "Jalsha Movies HD",
             "logo": "https://i.postimg.cc/T2nGNxc8/20250707-053157.png",
             "group": "Bangla",
@@ -893,12 +881,6 @@
             "logo": "https://madanichannelbangla.tv/img/img/logo/b-logo.png",
             "group": "Bangla",
             "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
-        },
-        {
-            "name": "Me Tv",
-            "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
-            "group": "Bangla",
-            "stream_url": "https://iptvbd.live/metv1080/1080.m3u8"
         },
         {
             "name": "Mohona TV",
@@ -1329,6 +1311,12 @@
             "stream_url": "https://tvsen7.aynaott.com/asports-bkp/index.m3u8"
         },
         {
+            "name": "Astro Cricbuzz",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
+        },
+        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -1473,6 +1461,12 @@
             "name": "Sky Sports Cricket HD",
             "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
             "group": "Sports",
+            "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/7343/index.m3u8"
+        },
+        {
+            "name": "Sky Sports Cricket HD",
+            "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
+            "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/7343/index.m3u8"
         },
         {
@@ -1480,6 +1474,12 @@
             "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5039/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS PREMIER LEAGUE",
+            "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
+            "group": "Sports",
+            "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/5042/index.m3u8"
         },
         {
             "name": "SKY SPORTS PREMIER LEAGUE",
@@ -2259,6 +2259,12 @@
             "stream_url": "https://tvsen7.aynaott.com/disney/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+        },
+        {
+            "name": "Sonic Bangla",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
+            "group": "Kids",
+            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
