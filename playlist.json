@@ -1563,12 +1563,6 @@
             "stream_url": "http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox"
         },
         {
-            "name": "Star Sports SL 2",
-            "logo": "https://i.postimg.cc/DzvFX06y/20251002-225947.png",
-            "group": "Sports",
-            "stream_url": "http://dsmqbfez.pardns.com/live/6CTB9BKG/4Q7Y9DFW/1470717.m3u8"
-        },
-        {
             "name": "T Sports",
             "logo": "https://i.imgur.com/2JzlorD.png",
             "group": "Sports",
@@ -2241,6 +2235,12 @@
             "stream_url": "https://tvsen7.aynaott.com/disney/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+        },
+        {
+            "name": "Sonic Bangla",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
+            "group": "Kids",
+            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
