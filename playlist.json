@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 405,
+    "total_channels": 402,
     "status": "success",
     "channels": [
         {
@@ -20,6 +20,12 @@
             "logo": "https://i.postimg.cc/yYV4b3zP/20250529-103431.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8"
+        },
+        {
+            "name": "Ananda TV",
+            "logo": "https://i.imgur.com/jkbo7Qe.png",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
         },
         {
             "name": "Ananda TV",
@@ -785,6 +791,12 @@
             "stream_url": "http://103.89.248.130:8082/INDEPENDENT-NEWS/index.m3u8"
         },
         {
+            "name": "IQRA BANGLA",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/iqra_bangla.png",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8"
+        },
+        {
             "name": "Islamic TV",
             "logo": "https://ui-avatars.com/api/?name=Islamic%20TV&background=17324d&color=ffffff&size=256&length=3&format=png",
             "group": "Bangla",
@@ -869,6 +881,12 @@
             "logo": "https://madanichannelbangla.tv/img/img/logo/b-logo.png",
             "group": "Bangla",
             "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
+        },
+        {
+            "name": "Me Tv",
+            "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
+            "group": "Bangla",
+            "stream_url": "https://iptvbd.live/metv1080/1080.m3u8"
         },
         {
             "name": "Mohona TV",
@@ -1154,12 +1172,6 @@
             "stream_url": "http://103.175.73.12:8080/live/379/379_0.m3u8"
         },
         {
-            "name": "Somoy Tv",
-            "logo": "https://i.postimg.cc/Qxn4JFNV/20250529-071147.png",
-            "group": "Bangla",
-            "stream_url": "https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8"
-        },
-        {
             "name": "Somoy TV",
             "logo": "https://i.imgur.com/i54AQic.png",
             "group": "Bangla",
@@ -1299,12 +1311,6 @@
             "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
         },
         {
-            "name": "Astro Cricbuzz",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
-        },
-        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -1359,12 +1365,6 @@
             "stream_url": "http://103.135.253.32:8080/Ten-Sports/tracks-v1a1/mono.m3u8"
         },
         {
-            "name": "DAZN LaLiga HD",
-            "logo": "https://i.ibb.co.com/CpfVC7xc/images.png",
-            "group": "Sports",
-            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31856/index.m3u8"
-        },
-        {
             "name": "Dubai Sports 1",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_178fd67f7c1b0e4143333962bc7600e7_playmist_dubai_sports_2_400x400.jpg",
             "group": "Sports",
@@ -1401,12 +1401,6 @@
             "logo": "https://i.imgur.com/V8hb6tJ.png",
             "group": "Sports",
             "stream_url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8"
-        },
-        {
-            "name": "M+ LaLiga HD",
-            "logo": "https://i.ibb.co.com/7dd0RGhB/images-1.png",
-            "group": "Sports",
-            "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8"
         },
         {
             "name": "MIXER | NBC Sports",
@@ -1468,12 +1462,6 @@
             "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8"
-        },
-        {
-            "name": "Sony Sports Ten 3 HD Hindi",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
             "name": "Sony Ten 1",
@@ -1572,7 +1560,7 @@
             "name": "T Sports HD",
             "logo": "https://i.postimg.cc/VL5yTtwr/20250707-141739.png",
             "group": "Sports",
-            "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
+            "stream_url": "http://103.205.132.29:8081/T-Sports-FHD/index.m3u8"
         },
         {
             "name": "T Sports HD",
@@ -1917,12 +1905,6 @@
             "stream_url": "http://103.135.253.32:8080/Sony-Max-HD/index.m3u8"
         },
         {
-            "name": "Star Gold Thrills",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_gold_thrills.png",
-            "group": "Hindi Movie",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts"
-        },
-        {
             "name": "Zee Action",
             "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540",
             "group": "Hindi Movie",
@@ -2097,6 +2079,12 @@
             "stream_url": "http://103.172.29.30:9991/stream/channelid/1367268710"
         },
         {
+            "name": "ENT | DANGAL 2",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dangal_2.png",
+            "group": "Hindi",
+            "stream_url": "https://live-dangal2.akamaized.net/liveabr/playlist.m3u8"
+        },
+        {
             "name": "ENT | Dangal TV",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dangal_tv.png",
             "group": "Hindi",
@@ -2173,12 +2161,6 @@
             "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00260HWS.png?lock=720x540",
             "group": "Hindi",
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/203.ts"
-        },
-        {
-            "name": "Zee TV",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_tv.png",
-            "group": "Hindi",
-            "stream_url": "http://41.205.93.154/ZEE-TV/index.m3u8"
         },
         {
             "name": "Zee TV HD",
