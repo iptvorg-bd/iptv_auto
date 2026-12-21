@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 412,
+    "total_channels": 405,
     "status": "success",
     "channels": [
         {
@@ -20,12 +20,6 @@
             "logo": "https://i.postimg.cc/yYV4b3zP/20250529-103431.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/LeUAsthsyhAsdfdBf/index.m3u8"
-        },
-        {
-            "name": "Ananda TV",
-            "logo": "https://i.imgur.com/jkbo7Qe.png",
-            "group": "Bangla",
-            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
         },
         {
             "name": "Ananda TV",
@@ -791,12 +785,6 @@
             "stream_url": "http://103.89.248.130:8082/INDEPENDENT-NEWS/index.m3u8"
         },
         {
-            "name": "IQRA BANGLA",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/iqra_bangla.png",
-            "group": "Bangla",
-            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8"
-        },
-        {
             "name": "Islamic TV",
             "logo": "https://ui-avatars.com/api/?name=Islamic%20TV&background=17324d&color=ffffff&size=256&length=3&format=png",
             "group": "Bangla",
@@ -947,6 +935,12 @@
             "logo": "https://i.postimg.cc/HxGF4V2b/20250529-103226.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8"
+        },
+        {
+            "name": "My TV",
+            "logo": "https://i.imgur.com/475qK5T.png",
+            "group": "Bangla",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
         },
         {
             "name": "My TV",
@@ -1827,6 +1821,12 @@
             "stream_url": "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8"
         },
         {
+            "name": "B4U Movies",
+            "logo": "https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540",
+            "group": "Hindi Movie",
+            "stream_url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8"
+        },
+        {
             "name": "Colors Cineplex",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_cineplex.png",
             "group": "Hindi Movie",
@@ -2097,12 +2097,6 @@
             "stream_url": "http://103.172.29.30:9991/stream/channelid/1367268710"
         },
         {
-            "name": "ENT | DANGAL 2",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dangal_2.png",
-            "group": "Hindi",
-            "stream_url": "https://live-dangal2.akamaized.net/liveabr/playlist.m3u8"
-        },
-        {
             "name": "ENT | Dangal TV",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dangal_tv.png",
             "group": "Hindi",
@@ -2113,6 +2107,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dd_bharati.png",
             "group": "Hindi",
             "stream_url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8"
+        },
+        {
+            "name": "ENT | DD National HD",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/2/2a/Ddnational2023.png",
+            "group": "Hindi",
+            "stream_url": "https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8"
         },
         {
             "name": "ENT | Shemaroo TV",
@@ -2294,12 +2294,6 @@
             "name": "Nat Geo Wild",
             "logo": "https://iptvx.one/picons/nat-geo-wild.png",
             "group": "Documentary & Info",
-            "stream_url": "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8"
-        },
-        {
-            "name": "Nat Geo Wild",
-            "logo": "https://iptvx.one/picons/nat-geo-wild.png",
-            "group": "Documentary & Info",
             "stream_url": "http://103.89.248.130:8082/nat-geo-wild/index.m3u8"
         },
         {
@@ -2321,22 +2315,10 @@
             "stream_url": "https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8"
         },
         {
-            "name": "9xm",
-            "logo": "https://i.postimg.cc/P5yq7ncL/20250529-120144.png",
-            "group": "Music",
-            "stream_url": "https://wiselp.wiseplayout.com/9XM/master.m3u8"
-        },
-        {
             "name": "9XM",
             "logo": "https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540",
             "group": "Music",
             "stream_url": "https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8"
-        },
-        {
-            "name": "9xm Jalwa",
-            "logo": "https://i.postimg.cc/gj7ghJrx/20250630-053007.png",
-            "group": "Music",
-            "stream_url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8"
         },
         {
             "name": "B4U Music",
@@ -2361,12 +2343,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_mtv_biggest_pop_usa.png",
             "group": "Music",
             "stream_url": "https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d14fd1a252d35decbc4080clivestitch/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a02e7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=db3aa987-9f35-4664-b523-5fe34623b36c&profilesFromStream=true"
-        },
-        {
-            "name": "EN | MTV Live",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_mtv_live.png",
-            "group": "Music",
-            "stream_url": "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8"
         },
         {
             "name": "EN | MTV Yo!",
@@ -2399,6 +2375,12 @@
             "stream_url": "https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8"
         },
         {
+            "name": "Mastiii",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mastiii.png",
+            "group": "Music",
+            "stream_url": "https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8"
+        },
+        {
             "name": "MTV",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mtv.svg",
             "group": "Music",
@@ -2410,30 +2392,6 @@
             "group": "Music",
             "stream_url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-        },
-        {
-            "name": "MU | 9X Jalwa",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_9x_jalwa.png",
-            "group": "Music",
-            "stream_url": "https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/70fca4d1-156e-4c03-baa4-9a4b602e33d5/0.m3u8"
-        },
-        {
-            "name": "MU | 9X JHAKAAS",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_9x_jhakaas.webp",
-            "group": "Music",
-            "stream_url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8"
-        },
-        {
-            "name": "MU | 9X TASHAN",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_9x_tashan.webp",
-            "group": "Music",
-            "stream_url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8"
-        },
-        {
-            "name": "MU | 9XM",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_9xm.png",
-            "group": "Music",
-            "stream_url": "https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8"
         },
         {
             "name": "MU | YRF Music HD",
