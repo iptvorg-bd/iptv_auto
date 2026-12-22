@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 402,
+    "total_channels": 427,
     "status": "success",
     "channels": [
         {
@@ -79,7 +79,7 @@
             "name": "ATN Bangla",
             "logo": "https://i.postimg.cc/FHBMzPkW/20250529-102502.png",
             "group": "Bangla",
-            "stream_url": "https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8"
+            "stream_url": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8"
         },
         {
             "name": "ATN Bangla",
@@ -103,7 +103,7 @@
             "name": "ATN News",
             "logo": "https://i.postimg.cc/4NBkk4fT/20250529-102724.png",
             "group": "Bangla",
-            "stream_url": "https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8"
+            "stream_url": "https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8"
         },
         {
             "name": "ATN News",
@@ -128,6 +128,13 @@
             "logo": "https://i.imgur.com/DLGjTfI.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
+        },
+        {
+            "name": "Bangla TV",
+            "logo": "https://i.imgur.com/DLGjTfI.png",
+            "group": "Bangla",
+            "stream_url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8",
+            "user_agent": "oxoo/1.3.9.d (Linux;Android 7.1.2) ExoPlayerLib/2.14.1"
         },
         {
             "name": "BANGLA VISION",
@@ -469,7 +476,7 @@
             "name": "DBC News",
             "logo": "https://i.postimg.cc/nzvgdpRg/20250529-102312.png",
             "group": "Bangla",
-            "stream_url": "https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8"
+            "stream_url": "https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8"
         },
         {
             "name": "DBC News",
@@ -552,12 +559,6 @@
             "logo": "https://i.postimg.cc/0QRKCsfQ/20240823_020937.png",
             "group": "Bangla",
             "stream_url": "http://103.165.93.31:8095/duranta/index.m3u8"
-        },
-        {
-            "name": "Ekattor HD",
-            "logo": "https://i.postimg.cc/D0xCDZqj/20250529-071258.png",
-            "group": "Bangla",
-            "stream_url": "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8"
         },
         {
             "name": "Ekattor TV",
@@ -812,12 +813,6 @@
             "logo": "https://i.postimg.cc/T2nGNxc8/20250707-053157.png",
             "group": "Bangla",
             "stream_url": "http://103.205.132.29:8081/Jalsha-Movies/index.m3u8"
-        },
-        {
-            "name": "Jamuna",
-            "logo": "https://i.postimg.cc/L4D0hyrt/P-071035.png",
-            "group": "Bangla",
-            "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8"
         },
         {
             "name": "Jamuna TV",
@@ -1238,6 +1233,18 @@
             "stream_url": "http://103.89.248.130:8082/sunbangla/index.m3u8"
         },
         {
+            "name": "Thikana",
+            "logo": "https://ui-avatars.com/api/?name=Thikana&background=17324d&color=ffffff&size=256&length=3&format=png",
+            "group": "Bangla",
+            "stream_url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8"
+        },
+        {
+            "name": "Thikana Television",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/thikana_television.png",
+            "group": "Bangla",
+            "stream_url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
+        },
+        {
             "name": "Zee 24 Ghanta",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_24_ghanta.png",
             "group": "Bangla",
@@ -1298,6 +1305,12 @@
             "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
         },
         {
+            "name": "beIN Sports 1",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_1.svg",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
+        },
+        {
             "name": "BeiN Sports 1",
             "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
             "group": "Sports",
@@ -1316,10 +1329,40 @@
             "stream_url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
         },
         {
+            "name": "beIN Sports 3",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_3.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6124/index.m3u8"
+        },
+        {
             "name": "BeiN Sports 3",
             "logo": "https://i.postimg.cc/yNn7LhD0/20250529-125913.png",
             "group": "Sports",
             "stream_url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+        },
+        {
+            "name": "beIN SPORTS 4",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_4.svg",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6125/index.m3u8"
+        },
+        {
+            "name": "beIN SPORTS 5",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_5.svg",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6126/index.m3u8"
+        },
+        {
+            "name": "beIN SPORTS 6",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_6.svg",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6127/index.m3u8"
+        },
+        {
+            "name": "beIN SPORTS 7",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_7.svg",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6128/index.m3u8"
         },
         {
             "name": "beIN SPORTS XTRA",
@@ -1355,6 +1398,12 @@
             "name": "DAZN LaLiga HD",
             "logo": "https://i.ibb.co.com/CpfVC7xc/images.png",
             "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/31856/index.m3u8"
+        },
+        {
+            "name": "DAZN LaLiga HD",
+            "logo": "https://i.ibb.co.com/CpfVC7xc/images.png",
+            "group": "Sports",
             "stream_url": "http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31856/index.m3u8"
         },
         {
@@ -1384,6 +1433,12 @@
             "stream_url": "https://tvsen6.aynaott.com/beinsports/index.m3u8"
         },
         {
+            "name": "FOX Cricket 501 HD",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_cricket_501_hd.svg",
+            "group": "Sports",
+            "stream_url": "http://i0ckghar.otttv.pw/iptv/HYVPB352KPFADRC2A2KTW8XK/19146/index.m3u8"
+        },
+        {
             "name": "Fox Sports 1",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fox_sports_1.svg",
             "group": "Sports",
@@ -1394,6 +1449,12 @@
             "logo": "https://i.imgur.com/V8hb6tJ.png",
             "group": "Sports",
             "stream_url": "https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/FOX501HD.m3u8"
+        },
+        {
+            "name": "M+ LaLiga HD",
+            "logo": "https://i.ibb.co.com/7dd0RGhB/images-1.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/31853/index.m3u8"
         },
         {
             "name": "M+ LaLiga HD",
@@ -1426,11 +1487,40 @@
             "stream_url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8"
         },
         {
-            "name": "Sky Sports Cricket",
-            "logo": "https://i.postimg.cc/4NyDyTLY/Gemini-Generated-Image-ywt7duywt7duywt7.jpg",
+            "name": "Sky Sport Bundesliga 1 HD",
+            "logo": "https://i.ibb.co.com/C53q8BDh/1.png",
             "group": "Sports",
-            "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-            "referer": "Mozila"
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/2480/index.m3u8"
+        },
+        {
+            "name": "Sky Sport Bundesliga 2 HD",
+            "logo": "https://i.ibb.co.com/KxpkM672/Sky-Sport-Bundesliga-2.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/7234/index.m3u8"
+        },
+        {
+            "name": "Sky Sport Bundesliga 3 HD",
+            "logo": "https://i.ibb.co.com/XfXszg5n/3.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/7235/index.m3u8"
+        },
+        {
+            "name": "Sky Sports Action",
+            "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9155/index.m3u"
+        },
+        {
+            "name": "Sky Sports Cricket",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_sports_cricket.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9258/index.m3u8"
+        },
+        {
+            "name": "Sky Sports Cricket HD",
+            "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
+            "group": "Sports",
+            "stream_url": "http://vbxvnxfr.megatv.fun/iptv/D75X5Q6FURMZYZ/7343/index.m3u8"
         },
         {
             "name": "Sky Sports Cricket HD",
@@ -1439,10 +1529,58 @@
             "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/7343/index.m3u8"
         },
         {
+            "name": "Sky Sports Cricket HD",
+            "logo": "https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png",
+            "group": "Sports",
+            "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/7343/index.m3u8"
+        },
+        {
+            "name": "Sky Sports Football",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_sports_football.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9289/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS Mix HD",
+            "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/5039/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS Mix HD",
+            "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
+            "group": "Sports",
+            "stream_url": "http://vbxvnxfr.megatv.fun/iptv/D75X5Q6FURMZYZ/5039/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS Mix HD",
+            "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
+            "group": "Sports",
+            "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5039/index.m3u8"
+        },
+        {
+            "name": "Sky Sports NFL",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_sports_nfl.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9155/index.m3u8"
+        },
+        {
             "name": "SKY SPORTS PREMIER LEAGUE",
             "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
             "group": "Sports",
             "stream_url": "http://33a28853.cbilant.com/iptv/HVGN6PEPMAXGE2R9NS99WXG4/5042/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS PREMIER LEAGUE",
+            "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/5042/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS PREMIER LEAGUE",
+            "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
+            "group": "Sports",
+            "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8"
         },
         {
             "name": "Sony Sports Ten 3 HD Hindi",
@@ -1880,6 +2018,12 @@
             "stream_url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/tracks-v1a1/mono.m3u8"
         },
         {
+            "name": "Sony Max",
+            "logo": "https://i.postimg.cc/YS3BdNNW/20240823_022655.png",
+            "group": "Hindi Movie",
+            "stream_url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/151.ts"
+        },
+        {
             "name": "Sony Max HD",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_max_hd.png",
             "group": "Hindi Movie",
@@ -2190,6 +2334,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network_retro_blast.png",
             "group": "Kids",
             "stream_url": "https://retroblast.tv/hls/0/stream.m3u8?cachebust=f224d41f"
+        },
+        {
+            "name": "Disney Channel",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c0/Disney_Channel_2022.svg",
+            "group": "Kids",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6965/index.m3u8"
         },
         {
             "name": "Disney Channel",
