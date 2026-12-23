@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 419,
+    "total_channels": 414,
     "status": "success",
     "channels": [
         {
@@ -128,6 +128,13 @@
             "logo": "https://i.imgur.com/DLGjTfI.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
+        },
+        {
+            "name": "Bangla TV",
+            "logo": "https://i.imgur.com/DLGjTfI.png",
+            "group": "Bangla",
+            "stream_url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8",
+            "user_agent": "oxoo/1.3.9.d (Linux;Android 7.1.2) ExoPlayerLib/2.14.1"
         },
         {
             "name": "BANGLA VISION",
@@ -742,6 +749,12 @@
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
         },
         {
+            "name": "IN | R Plus News",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
+        },
+        {
             "name": "IN | Republic Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
             "group": "Bangla",
@@ -1069,6 +1082,12 @@
         },
         {
             "name": "R Plus Gold",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
+        },
+        {
+            "name": "R Plus Gold",
             "logo": "https://i.postimg.cc/P5GdL9Q7/RPlus-Gold-logo-(2013).webp",
             "group": "Bangla",
             "stream_url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8"
@@ -1127,12 +1146,6 @@
             "logo": "https://i.postimg.cc/pdddb1bs/20250529-120025.png",
             "group": "Bangla",
             "stream_url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
-        },
-        {
-            "name": "Sangeet Bangla",
-            "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540",
-            "group": "Bangla",
-            "stream_url": "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8"
         },
         {
             "name": "Sangeet Bangla",
@@ -1200,12 +1213,6 @@
             "logo": "https://i.postimg.cc/hvRgj26W/20250529-105408.png",
             "group": "Bangla",
             "stream_url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/playlist.m3u8"
-        },
-        {
-            "name": "Sun Bangla",
-            "logo": "https://i.postimg.cc/wM44Y5g2/20250711-062827.png",
-            "group": "Bangla",
-            "stream_url": "http://27.124.71.27/Sun_Bangla/index.m3u8"
         },
         {
             "name": "Sun Bangla",
@@ -1292,34 +1299,16 @@
             "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8"
         },
         {
-            "name": "BeiN Sports 1",
-            "logo": "https://i.postimg.cc/855N9Fv9/20250529-125601.png",
-            "group": "Sports",
-            "stream_url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
-        },
-        {
             "name": "beIN Sports 1",
             "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
             "group": "Sports",
             "stream_url": "http://ua102.online24.pm:8222/1101/video.m3u8?token=350B326FB34F4B8"
         },
         {
-            "name": "BeiN Sports 2",
-            "logo": "https://i.postimg.cc/RFD4BMQF/20250529-125806.png",
-            "group": "Sports",
-            "stream_url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-        },
-        {
             "name": "beIN Sports 3",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_3.png",
             "group": "Sports",
             "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6124/index.m3u8"
-        },
-        {
-            "name": "BeiN Sports 3",
-            "logo": "https://i.postimg.cc/yNn7LhD0/20250529-125913.png",
-            "group": "Sports",
-            "stream_url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
         },
         {
             "name": "beIN SPORTS 4",
@@ -1835,6 +1824,12 @@
             "stream_url": "https://download.quranicaudio.com/qdc/abdurrahmaan_as_sudais/murattal/96.mp3"
         },
         {
+            "name": "Quran Live",
+            "logo": "https://ui-avatars.com/api/?name=Quran%20Live&background=17324d&color=ffffff&size=256&length=3&format=png",
+            "group": "Islamic TV",
+            "stream_url": "https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8"
+        },
+        {
             "name": "QURAN RADIOTV SMC",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran_radiotv_smc.png",
             "group": "Islamic TV",
@@ -2077,12 +2072,6 @@
             "stream_url": "https://tvsen3.aynaott.com/u3NjUrny/index.m3u8"
         },
         {
-            "name": "Movies Now",
-            "logo": "https://i.postimg.cc/pLWxtpML/20260402-212201.png",
-            "group": "English Movie",
-            "stream_url": "http://27.124.71.27/Movies_Now/index.m3u8"
-        },
-        {
             "name": "Star Maa Movies",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_maa_movies.png",
             "group": "English Movie",
@@ -2251,12 +2240,6 @@
             "stream_url": "https://d47ddb99.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVUVkhEVUtHZXJtYW55X0hMUw/playlist.m3u8"
         },
         {
-            "name": "0. Disney Jr.",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_disney_jr.png",
-            "group": "Kids",
-            "stream_url": "http://190.93.224.42/DISNEY-JR/index.m3u8"
-        },
-        {
             "name": "0. Sonic The Hedgehog",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Classic_Sonic_01_copy.png",
             "group": "Kids",
@@ -2329,12 +2312,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary & Info",
             "stream_url": "https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8"
-        },
-        {
-            "name": "Animal Planet HD",
-            "logo": "https://i.postimg.cc/43NXkFx5/20240823_023458.png",
-            "group": "Documentary & Info",
-            "stream_url": "http://27.124.71.27/Animal_Planet/index.m3u8"
         },
         {
             "name": "Discovery",
@@ -2480,12 +2457,6 @@
             "logo": "https://a.jsrdn.com/hls/23146/yrf-music/logo_20240322_175611_70.png",
             "group": "Music",
             "stream_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8"
-        },
-        {
-            "name": "Music India",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/music_india.png",
-            "group": "Music",
-            "stream_url": "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8"
         },
         {
             "name": "YRF Music",
