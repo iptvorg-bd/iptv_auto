@@ -1,4 +1,4 @@
-#EXTM3U name="Ahmed Store Collected | Total: 754"
+#EXTM3U name="Ahmed Store Collected | Total: 749"
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b7/Ananda_TV_logo.png" group-title="Bangla",ANANDA TV HD
 http://103.135.253.32:8080/Anando-TV/index.m3u8
@@ -484,7 +484,7 @@ https://toffee.sm-monirul-islam-rs.workers.dev/zee_bangla_cinema/index.m3u8
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HLdjn6zR/20250602-220804.png" group-title="Bangla",Colors Bangla HD
-https://livetv.shamon-cable.net/proxy/proxy.php?id=72afb7238ce722b22c455df9c5c03a4ef38b
+https://livetv.shamon-cable.net/proxy/proxy.php?id=73f219e3e56b4f2426d6e12499627ab566d5
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wM44Y5g2/20250711-062827.png" group-title="Bangla",Sun Bangla
 http://27.124.71.27/Sun_Bangla/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T2nGNxc8/20250707-053157.png" group-title="Bangla",Jalsha Movies HD
@@ -524,8 +524,6 @@ https://toffee.sm-monirul-islam-rs.workers.dev/sony_sab_hd/index.m3u8
 https://toffee.sm-monirul-islam-rs.workers.dev/sony_pix_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pLWxtpML/20260402-212201.png" group-title="English Movie",Movies Now
 http://27.124.71.27/Movies_Now/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4dQCpzTm/20250630-050342.png" group-title="Kids",Nick Bangla
-http://live.balajibroadband.com:3500/live/1341.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3FbtF4r/20250529-115709.png" group-title="Kids",Pogo
 https://toffee.sm-monirul-islam-rs.workers.dev/pogo/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pXdcjfHg/20250529-115821.png" group-title="Documentary & Info",Discovery Kids
@@ -572,18 +570,9 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/x12k7R1Z/20250529-122855.png" group-title="Sports",Sony Ten 2
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/vH9g3jb9/20250529-123011.png" group-title="Sports",Sony Ten 3
-#EXTVLCOPT:http-referrer=https://techandeat.online
-http://sonyliv.sm-iptv.xyz/sony_ten_3_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kMLRN93q/20250529-123147.png" group-title="Sports",Sony Ten 5
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/855N9Fv9/20250529-125601.png" group-title="Sports",BeiN Sports 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/RFD4BMQF/20250529-125806.png" group-title="Sports",BeiN Sports 2
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yNn7LhD0/20250529-125913.png" group-title="Sports",BeiN Sports 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="Bangla",Ananda TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jkbo7Qe.png" group-title="Bangla",Ananda TV
