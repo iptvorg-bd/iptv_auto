@@ -190,12 +190,6 @@
             "stream_url": "http://103.135.253.32:8080/Indipendent/index.m3u8"
         },
         {
-            "name": "BD | Jago News 24",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_jago_news_24.webp",
-            "group": "Bangla",
-            "stream_url": "https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8"
-        },
-        {
             "name": "BD | JAMUNA TV",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_jamuna_tv.png",
             "group": "Bangla",
@@ -1014,12 +1008,6 @@
             "stream_url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/411.ts"
         },
         {
-            "name": "NRB HD TV",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nrb_hd_tv.png",
-            "group": "Bangla",
-            "stream_url": "https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8"
-        },
-        {
             "name": "NTV",
             "logo": "https://i.imgur.com/l75bDTx.png",
             "group": "Bangla",
@@ -1450,6 +1438,18 @@
             "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/2480/index.m3u8"
         },
         {
+            "name": "Sky Sport Bundesliga 2 HD",
+            "logo": "https://i.ibb.co.com/KxpkM672/Sky-Sport-Bundesliga-2.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/7234/index.m3u8"
+        },
+        {
+            "name": "Sky Sport Bundesliga 3 HD",
+            "logo": "https://i.ibb.co.com/XfXszg5n/3.png",
+            "group": "Sports",
+            "stream_url": "http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/7235/index.m3u8"
+        },
+        {
             "name": "Sky Sports Action",
             "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",
             "group": "Sports",
@@ -1502,6 +1502,12 @@
             "name": "SKY SPORTS Mix HD",
             "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
             "group": "Sports",
+            "stream_url": "http://vbxvnxfr.megatv.fun/iptv/D75X5Q6FURMZYZ/5039/index.m3u8"
+        },
+        {
+            "name": "SKY SPORTS Mix HD",
+            "logo": "https://i.ibb.co.com/6ckgkzSh/4573.png",
+            "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5039/index.m3u8"
         },
         {
@@ -1527,12 +1533,6 @@
             "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8"
-        },
-        {
-            "name": "Sony Sports Ten 3 HD Hindi",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
             "name": "Sony Ten 1",
