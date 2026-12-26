@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 413,
+    "total_channels": 412,
     "status": "success",
     "channels": [
         {
@@ -743,12 +743,6 @@
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
         },
         {
-            "name": "IN | R Plus News",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
-            "group": "Bangla",
-            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
-        },
-        {
             "name": "IN | Republic Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
             "group": "Bangla",
@@ -1061,12 +1055,6 @@
             "logo": "https://i.imgur.com/1ztVXUi.png",
             "group": "Bangla",
             "stream_url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8?sid=RZNvDGQ64ECAC6SIlqJPeA"
-        },
-        {
-            "name": "R Plus Gold",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
-            "group": "Bangla",
-            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
         },
         {
             "name": "R Plus Gold",
@@ -2277,6 +2265,12 @@
             "stream_url": "https://tvsen7.aynaott.com/disney/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+        },
+        {
+            "name": "Sonic Bangla",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
+            "group": "Kids",
+            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
