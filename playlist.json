@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 412,
+    "total_channels": 419,
     "status": "success",
     "channels": [
         {
@@ -455,10 +455,22 @@
             "stream_url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8"
         },
         {
+            "name": "Colors Bangla Cinema",
+            "logo": "https://i.postimg.cc/13pfykGD/20250602-220936.png",
+            "group": "Bangla",
+            "stream_url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6bc36af6f70b189f7ac49288e371c42689cf"
+        },
+        {
             "name": "Colors Bangla HD",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_hd.png",
             "group": "Bangla",
             "stream_url": "https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8"
+        },
+        {
+            "name": "Colors Bangla HD",
+            "logo": "https://i.postimg.cc/HLdjn6zR/20250602-220804.png",
+            "group": "Bangla",
+            "stream_url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ded20c10a5728d1459be14dded16fea6e1a6"
         },
         {
             "name": "Colors Bangla HD",
@@ -743,6 +755,12 @@
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
         },
         {
+            "name": "IN | R Plus News",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
+        },
+        {
             "name": "IN | Republic Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
             "group": "Bangla",
@@ -795,6 +813,12 @@
             "logo": "https://dtil.tmsimg.com/assets/s143219_ld_h15_aa.png?lock=720x540",
             "group": "Bangla",
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/425.ts"
+        },
+        {
+            "name": "Jalsha Movies HD",
+            "logo": "https://i.postimg.cc/T2nGNxc8/20250707-053157.png",
+            "group": "Bangla",
+            "stream_url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f3c1a6c91efa6c03f72dd8f1cfcba9daae71"
         },
         {
             "name": "Jamuna TV",
@@ -1055,6 +1079,12 @@
             "logo": "https://i.imgur.com/1ztVXUi.png",
             "group": "Bangla",
             "stream_url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8?sid=RZNvDGQ64ECAC6SIlqJPeA"
+        },
+        {
+            "name": "R Plus Gold",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
         },
         {
             "name": "R Plus Gold",
@@ -1612,6 +1642,12 @@
         },
         {
             "name": "T Sports HD",
+            "logo": "https://i.postimg.cc/VL5yTtwr/20250707-141739.png",
+            "group": "Sports",
+            "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
+        },
+        {
+            "name": "T Sports HD",
             "logo": "https://i.ibb.co.com/ymqQ0QZd/T-Sports-HD.png",
             "group": "Sports",
             "stream_url": "https://tvsen3.aynaott.com/Sports1/mono.m3u8"
@@ -1695,6 +1731,12 @@
             "logo": "https://i.postimg.cc/HntSg3xw/20240823_024624.png",
             "group": "Sports",
             "stream_url": "https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7058af1b60fb3bcfd7f687bf5b7866aa"
+        },
+        {
+            "name": "Willow Sports 2",
+            "logo": "https://i.postimg.cc/qgfrNjFH/20250529-123654.png",
+            "group": "Sports",
+            "stream_url": "https://tvsen7.aynaott.com/sdruntsAFfgg/index.m3u8"
         },
         {
             "name": "Willow Sports 2",

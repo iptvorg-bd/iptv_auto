@@ -1,4 +1,4 @@
-#EXTM3U name="Ahmed Store Collected | Total: 749"
+#EXTM3U name="Ahmed Store Collected | Total: 750"
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b7/Ananda_TV_logo.png" group-title="Bangla",ANANDA TV HD
 http://103.135.253.32:8080/Anando-TV/index.m3u8
@@ -484,13 +484,13 @@ https://toffee.sm-monirul-islam-rs.workers.dev/zee_bangla_cinema/index.m3u8
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HLdjn6zR/20250602-220804.png" group-title="Bangla",Colors Bangla HD
-https://livetv.shamon-cable.net/proxy/proxy.php?id=73f219e3e56b4f2426d6e12499627ab566d5
+https://livetv.shamon-cable.net/proxy/proxy.php?id=ded20c10a5728d1459be14dded16fea6e1a6
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wM44Y5g2/20250711-062827.png" group-title="Bangla",Sun Bangla
 http://27.124.71.27/Sun_Bangla/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T2nGNxc8/20250707-053157.png" group-title="Bangla",Jalsha Movies HD
-https://livetv.shamon-cable.net/proxy/proxy.php?id=3b22d987640c0632adf719bc70bb9b7fa19c
+https://livetv.shamon-cable.net/proxy/proxy.php?id=f3c1a6c91efa6c03f72dd8f1cfcba9daae71
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/13pfykGD/20250602-220936.png" group-title="Bangla",Colors Bangla Cinema
-https://livetv.shamon-cable.net/proxy/proxy.php?id=f9873d0c9fb9fd1e769468593282e0f09a82
+https://livetv.shamon-cable.net/proxy/proxy.php?id=6bc36af6f70b189f7ac49288e371c42689cf
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pdy3k1qZ/20251202-090150.png" group-title="Hindi",Colors
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HLvX9R1x/colors-cineplex-hd.png" group-title="Hindi Movie",Colors Cineplex
@@ -545,10 +545,11 @@ https://toffee.sm-monirul-islam-rs.workers.dev/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/k4xxp7zh/20251002-232031.png" group-title="Documentary & Info",Discovery HD
 https://toffee.sm-monirul-islam-rs.workers.dev/discovery_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VL5yTtwr/20250707-141739.png" group-title="Sports",T Sports HD
-#EXTVLCOPT:http-referrer=https://iscreen.com.bd
-https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qgfrNjFH/20250529-123654.png" group-title="Sports",Willow Sports HD
 https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qgfrNjFH/20250529-123654.png" group-title="Sports",Willow Sports 2
+https://tvsen7.aynaott.com/sdruntsAFfgg/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqbZdnHq/20251002-225834.png" group-title="Sports",A Sports HD
 https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fWV00yP8/20250529-123315.png" group-title="Sports",Ten Cricket
