@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 419,
+    "total_channels": 414,
     "status": "success",
     "channels": [
         {
@@ -128,13 +128,6 @@
             "logo": "https://i.imgur.com/DLGjTfI.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8"
-        },
-        {
-            "name": "Bangla TV",
-            "logo": "https://i.imgur.com/DLGjTfI.png",
-            "group": "Bangla",
-            "stream_url": "https://cdn.ghuddi.live/Bangla_TV/Bangla_TV_BD/playlist.m3u8",
-            "user_agent": "oxoo/1.3.9.d (Linux;Android 7.1.2) ExoPlayerLib/2.14.1"
         },
         {
             "name": "BANGLA VISION",
@@ -455,22 +448,10 @@
             "stream_url": "https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8"
         },
         {
-            "name": "Colors Bangla Cinema",
-            "logo": "https://i.postimg.cc/13pfykGD/20250602-220936.png",
-            "group": "Bangla",
-            "stream_url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6bc36af6f70b189f7ac49288e371c42689cf"
-        },
-        {
             "name": "Colors Bangla HD",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_hd.png",
             "group": "Bangla",
             "stream_url": "https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8"
-        },
-        {
-            "name": "Colors Bangla HD",
-            "logo": "https://i.postimg.cc/HLdjn6zR/20250602-220804.png",
-            "group": "Bangla",
-            "stream_url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ded20c10a5728d1459be14dded16fea6e1a6"
         },
         {
             "name": "Colors Bangla HD",
@@ -813,12 +794,6 @@
             "logo": "https://dtil.tmsimg.com/assets/s143219_ld_h15_aa.png?lock=720x540",
             "group": "Bangla",
             "stream_url": "http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/425.ts"
-        },
-        {
-            "name": "Jalsha Movies HD",
-            "logo": "https://i.postimg.cc/T2nGNxc8/20250707-053157.png",
-            "group": "Bangla",
-            "stream_url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f3c1a6c91efa6c03f72dd8f1cfcba9daae71"
         },
         {
             "name": "Jamuna TV",
@@ -1769,12 +1744,6 @@
             "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive.jpg",
             "group": "Islamic TV",
             "stream_url": "http://m.live.net.sa:1935/live/sunnah/playlist.m3u8"
-        },
-        {
-            "name": "BAHRAIN QURAN",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png",
-            "group": "Islamic TV",
-            "stream_url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8"
         },
         {
             "name": "Islam TV",
