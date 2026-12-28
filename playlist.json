@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 408,
+    "total_channels": 420,
     "status": "success",
     "channels": [
         {
@@ -847,6 +847,12 @@
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         },
         {
+            "name": "MADANI Channel Bangla",
+            "logo": "https://madanichannelbangla.tv/img/img/logo/b-logo.png",
+            "group": "Bangla",
+            "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
+        },
+        {
             "name": "Me Tv",
             "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
             "group": "Bangla",
@@ -947,6 +953,12 @@
             "logo": "https://i.imgur.com/475qK5T.png",
             "group": "Bangla",
             "stream_url": "http://103.89.248.130:8082/MY-TV/index.m3u8"
+        },
+        {
+            "name": "Nagorik",
+            "logo": "https://i.postimg.cc/8zQ0DYBH/20250720-201346.png",
+            "group": "Bangla",
+            "stream_url": "https://nago.mirpur.cloud/nagorik_r/index.m3u8"
         },
         {
             "name": "News 24",
@@ -1261,12 +1273,6 @@
             "logo": "https://i.postimg.cc/ZqbZdnHq/20251002-225834.png",
             "group": "Sports",
             "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
-        },
-        {
-            "name": "Astro Cricbuzz",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
-            "group": "Sports",
-            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
         },
         {
             "name": "beIN Sports 1",
@@ -1735,6 +1741,18 @@
             "stream_url": "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
         },
         {
+            "name": "Al Sunnah TV",
+            "logo": "https://www.jagobd.com/wp-content/uploads/2020/05/MakkahLive.jpg",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/sunnah/playlist.m3u8"
+        },
+        {
+            "name": "BAHRAIN QURAN",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png",
+            "group": "Islamic TV",
+            "stream_url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8"
+        },
+        {
             "name": "Islam TV",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/islam_tv.png",
             "group": "Islamic TV",
@@ -1783,6 +1801,12 @@
             "stream_url": "https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8"
         },
         {
+            "name": "QURAN",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/quran.png",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/quran/playlist.m3u8"
+        },
+        {
             "name": "Quran",
             "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-14/images_17ed47c6328295747a22ccdc939f9f0c_playmist_quran_400x400.jpg",
             "group": "Islamic TV",
@@ -1817,6 +1841,18 @@
             "logo": "https://i.imgur.com/79g2kMA.png",
             "group": "Islamic TV",
             "stream_url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
+        },
+        {
+            "name": "Sunnah",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a7/Saudi_Sunnah_TV_2020.png",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8"
+        },
+        {
+            "name": "Sunnah TV",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a7/Saudi_Sunnah_TV_2020.png",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8?v=1"
         },
         {
             "name": "& Pictures",
@@ -2249,6 +2285,12 @@
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
         },
         {
+            "name": "Sonic Bangla",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
+            "group": "Kids",
+            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
+        },
+        {
             "name": "0. Discovery Family",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/5/51/Discovery_Family.svg",
             "group": "Documentary & Info",
@@ -2327,10 +2369,22 @@
             "stream_url": "https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8"
         },
         {
+            "name": "9xm",
+            "logo": "https://i.postimg.cc/P5yq7ncL/20250529-120144.png",
+            "group": "Music",
+            "stream_url": "https://wiselp.wiseplayout.com/9XM/master.m3u8"
+        },
+        {
             "name": "9XM",
             "logo": "https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540",
             "group": "Music",
             "stream_url": "https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8"
+        },
+        {
+            "name": "9xm Jalwa",
+            "logo": "https://i.postimg.cc/gj7ghJrx/20250630-053007.png",
+            "group": "Music",
+            "stream_url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8"
         },
         {
             "name": "B4U Music",
@@ -2410,6 +2464,24 @@
             "group": "Music",
             "stream_url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+        },
+        {
+            "name": "MU | 9X JHAKAAS",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_9x_jhakaas.webp",
+            "group": "Music",
+            "stream_url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8"
+        },
+        {
+            "name": "MU | 9X TASHAN",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_9x_tashan.webp",
+            "group": "Music",
+            "stream_url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8"
+        },
+        {
+            "name": "MU | 9XM",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_9xm.png",
+            "group": "Music",
+            "stream_url": "https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8"
         },
         {
             "name": "MU | YRF Music HD",
