@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 408,
+    "total_channels": 405,
     "status": "success",
     "channels": [
         {
@@ -360,12 +360,6 @@
             "name": "Channel 9",
             "logo": "https://i.imgur.com/Xf5YuoE.png",
             "group": "Bangla",
-            "stream_url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/434.ts"
-        },
-        {
-            "name": "Channel 9",
-            "logo": "https://i.imgur.com/Xf5YuoE.png",
-            "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/kajlsd57jnkdf/index.m3u8"
         },
         {
@@ -558,6 +552,12 @@
             "name": "Ekushey TV",
             "logo": "https://i.postimg.cc/rsDjtcFp/20240822_225424.png",
             "group": "Bangla",
+            "stream_url": "http://ekusheyserver.com/etvlivesn.m3u8"
+        },
+        {
+            "name": "Ekushey TV",
+            "logo": "https://i.postimg.cc/rsDjtcFp/20240822_225424.png",
+            "group": "Bangla",
             "stream_url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
         },
         {
@@ -695,12 +695,6 @@
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
         },
         {
-            "name": "IN | R Plus News",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
-            "group": "Bangla",
-            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
-        },
-        {
             "name": "IN | Republic Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
             "group": "Bangla",
@@ -797,12 +791,6 @@
             "logo": "https://madanichannelbangla.tv/img/img/logo/b-logo.png",
             "group": "Bangla",
             "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
-        },
-        {
-            "name": "Me Tv",
-            "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
-            "group": "Bangla",
-            "stream_url": "https://iptvbd.live/metv1080/1080.m3u8"
         },
         {
             "name": "Mohona TV",
@@ -989,12 +977,6 @@
             "logo": "https://i.imgur.com/1ztVXUi.png",
             "group": "Bangla",
             "stream_url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8?sid=RZNvDGQ64ECAC6SIlqJPeA"
-        },
-        {
-            "name": "R Plus Gold",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
-            "group": "Bangla",
-            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
         },
         {
             "name": "R Plus Gold",
