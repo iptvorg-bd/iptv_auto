@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 390,
+    "total_channels": 393,
     "status": "success",
     "channels": [
         {
@@ -26,6 +26,12 @@
             "logo": "https://i.imgur.com/jkbo7Qe.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8"
+        },
+        {
+            "name": "Ananda TV",
+            "logo": "https://i.imgur.com/jkbo7Qe.png",
+            "group": "Bangla",
+            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8"
         },
         {
             "name": "Ananda TV",
@@ -1137,6 +1143,12 @@
             "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
         },
         {
+            "name": "Astro Cricbuzz",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
+        },
+        {
             "name": "beIN Sports 1",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_1.svg",
             "group": "Sports",
@@ -1402,6 +1414,12 @@
             "logo": "https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg",
             "group": "Sports",
             "stream_url": "http://6au8zl0c.megatv.fun/iptv/E8Q36367WLXKB3/5042/index.m3u8"
+        },
+        {
+            "name": "Sony Sports Ten 3 HD Hindi",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_sports_ten_3_hd.png",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts"
         },
         {
             "name": "Sony Ten 1",
