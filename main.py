@@ -32,10 +32,11 @@ CUSTOM_PLAYLISTS = [
 ]
 
 # ==============================================================================
-# ১.৫ যে নির্দিষ্ট স্ট্রিম URL গুলো সম্পূর্ণভাবে ব্লক থাকবে
+# ১.৫ যে নির্দিষ্ট ডোমেইন বা স্ট্রিম URL গুলো সম্পূর্ণভাবে ব্লক থাকবে
+# (এখানে পুরো URL, ডোমেইন বা URL-এর অংশ বসালেই সেই সব স্ট্রিম ব্লক হয়ে যাবে)
 # ==============================================================================
 BLOCKED_URLS = [
-    "http://app24.jagobd.com.bd/",
+    "app24.jagobd.com.bd",
 ]
 
 # ==============================================================================
@@ -252,8 +253,8 @@ def match_keyword(raw_lower_name, clean_space_name, norm_name, keyword):
     return True
 
 def is_blocked_url(url):
-    clean_url = url.strip()
-    return any(clean_url == blocked.strip() for blocked in BLOCKED_URLS if blocked.strip())
+    clean_url = url.strip().lower()
+    return any(blocked.strip().lower() in clean_url for blocked in BLOCKED_URLS if blocked.strip())
 
 def is_excluded_channel(channel):
     if is_blocked_url(channel.get('stream_url', '')):
