@@ -35,7 +35,7 @@ CUSTOM_PLAYLISTS = [
 # ১.৫ যে নির্দিষ্ট স্ট্রিম URL গুলো সম্পূর্ণভাবে ব্লক থাকবে
 # ==============================================================================
 BLOCKED_URLS = [
-    "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8",
+    "http://app24.jagobd.com.bd/",
 ]
 
 # ==============================================================================
