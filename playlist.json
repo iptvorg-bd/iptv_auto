@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 405,
+    "total_channels": 407,
     "status": "success",
     "channels": [
         {
@@ -695,6 +695,12 @@
             "stream_url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8"
         },
         {
+            "name": "IN | R Plus News",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_r_plus_news.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
+        },
+        {
             "name": "IN | Republic Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_republic_bangla.png",
             "group": "Bangla",
@@ -791,6 +797,12 @@
             "logo": "https://madanichannelbangla.tv/img/img/logo/b-logo.png",
             "group": "Bangla",
             "stream_url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8"
+        },
+        {
+            "name": "Me Tv",
+            "logo": "https://i.postimg.cc/j2hVjtyP/20250529-103904.png",
+            "group": "Bangla",
+            "stream_url": "https://iptvbd.live/metv1080/1080.m3u8"
         },
         {
             "name": "Mohona TV",
@@ -980,6 +992,12 @@
         },
         {
             "name": "R Plus Gold",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/r_plus_gold.png",
+            "group": "Bangla",
+            "stream_url": "https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8"
+        },
+        {
+            "name": "R Plus Gold",
             "logo": "https://i.postimg.cc/P5GdL9Q7/RPlus-Gold-logo-(2013).webp",
             "group": "Bangla",
             "stream_url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8"
@@ -1119,18 +1137,6 @@
             "stream_url": "http://103.89.248.130:8082/sunbangla/index.m3u8"
         },
         {
-            "name": "Thikana",
-            "logo": "https://ui-avatars.com/api/?name=Thikana&background=17324d&color=ffffff&size=256&length=3&format=png",
-            "group": "Bangla",
-            "stream_url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8"
-        },
-        {
-            "name": "Thikana Television",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/thikana_television.png",
-            "group": "Bangla",
-            "stream_url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
-        },
-        {
             "name": "Zee 24 Ghanta",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zee_24_ghanta.png",
             "group": "Bangla",
@@ -1201,6 +1207,12 @@
             "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
             "group": "Sports",
             "stream_url": "http://ua102.online24.pm:8222/1101/video.m3u8?token=350B326FB34F4B8"
+        },
+        {
+            "name": "beIN Sports 1",
+            "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+            "group": "Sports",
+            "stream_url": "http://host.phorious.art/validation/377?deviceMac=10:27:BE:25:67:80&split=33da9c80155413830543e27c8520ba99&smart=1"
         },
         {
             "name": "beIN Sports 3",

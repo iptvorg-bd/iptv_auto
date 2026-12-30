@@ -1,4 +1,4 @@
-#EXTM3U name="Ahmed Store Collected | Total: 750"
+#EXTM3U name="Ahmed Store Collected | Total: 745"
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b7/Ananda_TV_logo.png" group-title="Bangla",ANANDA TV HD
 http://103.135.253.32:8080/Anando-TV/index.m3u8
@@ -483,14 +483,6 @@ https://toffee.sm-monirul-islam-rs.workers.dev/zee_bangla_cinema/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqgJkbLq/20250529-111438.png" group-title="Bangla",Sony Aath
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HLdjn6zR/20250602-220804.png" group-title="Bangla",Colors Bangla HD
-https://livetv.shamon-cable.net/proxy/proxy.php?id=ded20c10a5728d1459be14dded16fea6e1a6
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/wM44Y5g2/20250711-062827.png" group-title="Bangla",Sun Bangla
-http://27.124.71.27/Sun_Bangla/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/T2nGNxc8/20250707-053157.png" group-title="Bangla",Jalsha Movies HD
-https://livetv.shamon-cable.net/proxy/proxy.php?id=f3c1a6c91efa6c03f72dd8f1cfcba9daae71
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/13pfykGD/20250602-220936.png" group-title="Bangla",Colors Bangla Cinema
-https://livetv.shamon-cable.net/proxy/proxy.php?id=6bc36af6f70b189f7ac49288e371c42689cf
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pdy3k1qZ/20251202-090150.png" group-title="Hindi",Colors
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HLvX9R1x/colors-cineplex-hd.png" group-title="Hindi Movie",Colors Cineplex
@@ -522,8 +514,6 @@ https://toffee.sm-monirul-islam-rs.workers.dev/sony_sab_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/yYTkD4Z5/20251222-213710.png" group-title="English Movie",Sony Pix
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://toffee.sm-monirul-islam-rs.workers.dev/sony_pix_hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pLWxtpML/20260402-212201.png" group-title="English Movie",Movies Now
-http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3FbtF4r/20250529-115709.png" group-title="Kids",Pogo
 https://toffee.sm-monirul-islam-rs.workers.dev/pogo/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pXdcjfHg/20250529-115821.png" group-title="Documentary & Info",Discovery Kids
