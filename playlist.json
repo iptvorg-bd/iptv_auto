@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 393,
+    "total_channels": 368,
     "status": "success",
     "channels": [
         {
@@ -28,18 +28,6 @@
             "stream_url": "https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8"
         },
         {
-            "name": "Ananda TV",
-            "logo": "https://i.imgur.com/jkbo7Qe.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "Ananda TV",
-            "logo": "https://i.imgur.com/jkbo7Qe.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/index.m3u8"
-        },
-        {
             "name": "ANANDA TV HD",
             "logo": "https://static.wikia.nocookie.net/etv-gspn-bangla/images/b/b7/Ananda_TV_logo.png",
             "group": "Bangla",
@@ -50,18 +38,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/asian_tv.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8"
-        },
-        {
-            "name": "Asian TV",
-            "logo": "https://i.imgur.com/k2adSjA.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/asian-test-sample-ok-d.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "Asian TV",
-            "logo": "https://i.imgur.com/k2adSjA.png",
-            "group": "Bangla",
-            "stream_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/asian-test-sample-ok-d.stream/tracks-v1a1/mono.m3u8"
         },
         {
             "name": "ATN BANGLA",
@@ -260,12 +236,6 @@
             "name": "BTV News",
             "logo": "https://i.postimg.cc/28VMF8hx/btv-news.png",
             "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/btvbd-office-sg.stream/index.m3u8"
-        },
-        {
-            "name": "BTV News",
-            "logo": "https://i.postimg.cc/28VMF8hx/btv-news.png",
-            "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/tV8mB2zP7rX4kL1w/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
@@ -275,30 +245,6 @@
             "logo": "https://i.postimg.cc/Zqgx8hm1/20260430-184013.png",
             "group": "Bangla",
             "stream_url": "https://fuckyou.smiptv.workers.dev/channel_1/index.m3u8"
-        },
-        {
-            "name": "Channel 1",
-            "logo": "https://i.postimg.cc/Zqgx8hm1/20260430-184013.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8"
-        },
-        {
-            "name": "Channel 1",
-            "logo": "https://i.postimg.cc/Zqgx8hm1/20260430-184013.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "Channel 16",
-            "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGN4JrZ3Ur3BHiD2tQhsQq3WQ5DXpv7HATFyNDT6o-rSNwAZaeQieMBdfPoGPio5UPipGV2ZBb8rLmyYJe5vySfQjEmTE5MLc_6q8CKfXuzb4eRQREjPiyL5tkncb1Xt5pVMJa6t77CT98JvAFozg95IH_9qofXJ2s1ubKCbJ-_JsuRVb458aBztLImQ/s1080/1000015295.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "Channel 16",
-            "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGN4JrZ3Ur3BHiD2tQhsQq3WQ5DXpv7HATFyNDT6o-rSNwAZaeQieMBdfPoGPio5UPipGV2ZBb8rLmyYJe5vySfQjEmTE5MLc_6q8CKfXuzb4eRQREjPiyL5tkncb1Xt5pVMJa6t77CT98JvAFozg95IH_9qofXJ2s1ubKCbJ-_JsuRVb458aBztLImQ/s1080/1000015295.png",
-            "group": "Bangla",
-            "stream_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8"
         },
         {
             "name": "Channel 24",
@@ -371,12 +317,6 @@
             "stream_url": "http://103.135.253.32:8080/Channel-S/index.m3u8"
         },
         {
-            "name": "Channel S",
-            "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/index.m3u8"
-        },
-        {
             "name": "Colors Bangla",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla.svg",
             "group": "Bangla",
@@ -442,12 +382,6 @@
             "name": "Desh TV",
             "logo": "https://i.imgur.com/ItrZok1.png",
             "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8"
-        },
-        {
-            "name": "Desh TV",
-            "logo": "https://i.imgur.com/ItrZok1.png",
-            "group": "Bangla",
             "stream_url": "http://103.89.248.130:8082/DESH/index.m3u8"
         },
         {
@@ -498,19 +432,7 @@
             "name": "Ekhon TV",
             "logo": "https://i.imgur.com/tRrDh6z.png",
             "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8"
-        },
-        {
-            "name": "Ekhon TV",
-            "logo": "https://i.imgur.com/tRrDh6z.png",
-            "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8"
-        },
-        {
-            "name": "Ekushey TV",
-            "logo": "https://i.postimg.cc/rsDjtcFp/20240822_225424.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekusheytv-8-org.stream/index.m3u8"
         },
         {
             "name": "Ekushey TV",
@@ -576,12 +498,6 @@
             "name": "Gazi TV",
             "logo": "https://i.imgur.com/2Lzhiq6.png",
             "group": "Bangla",
-            "stream_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "Gazi TV",
-            "logo": "https://i.imgur.com/2Lzhiq6.png",
-            "group": "Bangla",
             "stream_url": "http://103.89.248.130:8082/GAZI-TV/index.m3u8"
         },
         {
@@ -608,18 +524,6 @@
             "name": "Global TV",
             "logo": "https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Global%20Television%20Bangladesh.png",
             "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/playlist.m3u8"
-        },
-        {
-            "name": "Global TV",
-            "logo": "https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Global%20Television%20Bangladesh.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/index.m3u8"
-        },
-        {
-            "name": "Global TV",
-            "logo": "https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Global%20Television%20Bangladesh.png",
-            "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8"
         },
         {
@@ -627,12 +531,6 @@
             "logo": "https://i.postimg.cc/ry4QcVbh/20240822-231240.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/cLuA3hJR/index.m3u8"
-        },
-        {
-            "name": "Green TV",
-            "logo": "https://i.postimg.cc/ry4QcVbh/20240822-231240.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/greentv.stream/index.m3u8"
         },
         {
             "name": "IN | ABP Ananda",
@@ -687,12 +585,6 @@
             "logo": "https://i.imgur.com/POXFhGN.png",
             "group": "Bangla",
             "stream_url": "http://103.89.248.130:8082/INDEPENDENT-NEWS/index.m3u8"
-        },
-        {
-            "name": "Islamic TV",
-            "logo": "https://ui-avatars.com/api/?name=Islamic%20TV&background=17324d&color=ffffff&size=256&length=3&format=png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8"
         },
         {
             "name": "Jalsha Movies",
@@ -790,12 +682,6 @@
             "name": "Mohona TV",
             "logo": "https://i.imgur.com/E6doEWH.png",
             "group": "Bangla",
-            "stream_url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mohonatv.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "Mohona TV",
-            "logo": "https://i.imgur.com/E6doEWH.png",
-            "group": "Bangla",
             "stream_url": "http://103.89.248.130:8082/MOHONA-TV/index.m3u8"
         },
         {
@@ -809,12 +695,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movie_bangla_tv.png",
             "group": "Bangla",
             "stream_url": "http://alvetv.com/moviebanglatv/8080/index.m3u8"
-        },
-        {
-            "name": "Movie Bangla",
-            "logo": "https://moviebangla.tv/wp-content/uploads/2024/06/moviebanglatv-logo-2.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/moviebanglalink2.stream/tracks-v1a1/mono.m3u8"
         },
         {
             "name": "MU | DHOOM MUSIC Bangla",
@@ -833,18 +713,6 @@
             "logo": "https://i.imgur.com/475qK5T.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8"
-        },
-        {
-            "name": "My TV",
-            "logo": "https://i.imgur.com/475qK5T.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "My TV",
-            "logo": "https://i.imgur.com/475qK5T.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/mytv-up-off.stream/index.m3u8"
         },
         {
             "name": "My TV",
@@ -970,12 +838,6 @@
             "name": "RTV",
             "logo": "https://i.imgur.com/yu8ugqt.png",
             "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8"
-        },
-        {
-            "name": "RTV",
-            "logo": "https://i.imgur.com/yu8ugqt.png",
-            "group": "Bangla",
             "stream_url": "https://tvsen5.aynaott.com/RtvHD/index.m3u8?e=1753741197&u=9a031201-22d8-4f7e-9516-7d246a8fedc3&token=603a6374cb20aa96f523c1c04e820f85"
         },
         {
@@ -983,13 +845,6 @@
             "logo": "https://i.imgur.com/yu8ugqt.png",
             "group": "Bangla",
             "stream_url": "http://iptv.rtv-ooe.at/stream.m3u8"
-        },
-        {
-            "name": "SA TV",
-            "logo": "https://i.imgur.com/tL9kxxB.png",
-            "group": "Bangla",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8",
-            "user_agent": "oxoo/1.3.9.d (Linux;Android 7.1.2) ExoPlayerLib/2.14.1"
         },
         {
             "name": "SA TV HD",
@@ -1643,12 +1498,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/makkah_tv.webp",
             "group": "Islamic TV",
             "stream_url": "https://media2.streambrothers.com:1936/8122/8122/chunklist_w1247854077.m3u8"
-        },
-        {
-            "name": "Makkah TV",
-            "logo": "https://i.ibb.co/r2k71w5N/download.png",
-            "group": "Islamic TV",
-            "stream_url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/makkah.stream/index.m3u8"
         },
         {
             "name": "Peace TV English",
