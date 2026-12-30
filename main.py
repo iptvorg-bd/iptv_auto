@@ -32,6 +32,13 @@ CUSTOM_PLAYLISTS = [
 ]
 
 # ==============================================================================
+# ১.৫ যে নির্দিষ্ট স্ট্রিম URL গুলো সম্পূর্ণভাবে ব্লক থাকবে
+# ==============================================================================
+BLOCKED_URLS = [
+    "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8",
+]
+
+# ==============================================================================
 # ২. যে শব্দগুলো চ্যানেলের নাম বা গ্রুপে থাকলে চ্যানেলটি বাদ যাবে
 # ==============================================================================
 EXCLUDED_WORDS = [
@@ -244,7 +251,14 @@ def match_keyword(raw_lower_name, clean_space_name, norm_name, keyword):
             return False
     return True
 
+def is_blocked_url(url):
+    clean_url = url.strip()
+    return any(clean_url == blocked.strip() for blocked in BLOCKED_URLS if blocked.strip())
+
 def is_excluded_channel(channel):
+    if is_blocked_url(channel.get('stream_url', '')):
+        return True
+
     name_space = re.sub(r'[^a-zA-Z0-9]+', ' ', channel['name']).strip().lower()
     group_space = re.sub(r'[^a-zA-Z0-9]+', ' ', channel['group']).strip().lower()
 
@@ -482,13 +496,15 @@ def step2_build_fresh_final_playlist():
 
     for idx, ch in enumerate(collected_channels):
         stream_url = ch["stream_url"].strip()
+        if is_blocked_url(stream_url):
+            continue
         if stream_url and stream_url not in seen_urls:
             seen_urls.add(stream_url)
             priority = group_priority_map.get(ch["group"], 99)
             unique_stream_items.append((ch, priority, idx))
 
     duplicate_removed = len(collected_channels) - len(unique_stream_items)
-    print(f"🧹 [ধাপ ২] '{COLLECTED_M3U_FILE}' থেকে {duplicate_removed} টি ডুপ্লিকেট স্ট্রিম URL বাদ দেওয়া হয়েছে।")
+    print(f"🧹 [ধাপ ২] '{COLLECTED_M3U_FILE}' থেকে {duplicate_removed} টি ডুপ্লিকেট/ব্লকড স্ট্রিম URL বাদ দেওয়া হয়েছে।")
 
     if CHECK_STREAM_ALIVE:
         print(f"⚡ {len(unique_stream_items)} টি ইউনিক স্ট্রিম প্রসেস করা হচ্ছে (BDIX সংরক্ষিত + International লাইভ চেক)...")
