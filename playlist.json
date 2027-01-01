@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 368,
+    "total_channels": 372,
     "status": "success",
     "channels": [
         {
@@ -1004,6 +1004,12 @@
             "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
         },
         {
+            "name": "Astro Cricbuzz",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
+        },
+        {
             "name": "beIN Sports 1",
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_1.svg",
             "group": "Sports",
@@ -1826,6 +1832,12 @@
             "stream_url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8"
         },
         {
+            "name": "Dangal",
+            "logo": "https://dtil.tmsimg.com/assets/s142771_ld_h9_aa.png?lock=720x540",
+            "group": "Hindi",
+            "stream_url": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8"
+        },
+        {
             "name": "DD National",
             "logo": "https://dtil.tmsimg.com/assets/s158252_ld_h9_aa.png?lock=720x540",
             "group": "Hindi",
@@ -1860,6 +1872,12 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dangal_2.png",
             "group": "Hindi",
             "stream_url": "https://live-dangal2.akamaized.net/liveabr/playlist.m3u8"
+        },
+        {
+            "name": "ENT | Dangal TV",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_dangal_tv.png",
+            "group": "Hindi",
+            "stream_url": "https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8"
         },
         {
             "name": "ENT | DD Bharati",
@@ -1982,6 +2000,12 @@
             "stream_url": "https://tvsen7.aynaott.com/disney/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+        },
+        {
+            "name": "Sonic Bangla",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
+            "group": "Kids",
+            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
