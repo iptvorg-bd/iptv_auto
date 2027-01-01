@@ -282,6 +282,12 @@
             "name": "Channel 9",
             "logo": "https://i.imgur.com/Xf5YuoE.png",
             "group": "Bangla",
+            "stream_url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/434.ts"
+        },
+        {
+            "name": "Channel 9",
+            "logo": "https://i.imgur.com/Xf5YuoE.png",
+            "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/kajlsd57jnkdf/index.m3u8"
         },
         {
@@ -573,12 +579,6 @@
             "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_tv9_bangla.svg",
             "group": "Bangla",
             "stream_url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
-        },
-        {
-            "name": "Independent TV",
-            "logo": "https://i.imgur.com/POXFhGN.png",
-            "group": "Bangla",
-            "stream_url": "http://premiumtvs.space/live/YqXTywueEV/damp2purchase/423.ts"
         },
         {
             "name": "Independent TV",
@@ -1002,6 +1002,12 @@
             "logo": "https://i.postimg.cc/ZqbZdnHq/20251002-225834.png",
             "group": "Sports",
             "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8"
+        },
+        {
+            "name": "Astro Cricbuzz",
+            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg",
+            "group": "Sports",
+            "stream_url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts"
         },
         {
             "name": "beIN Sports 1",
@@ -1994,12 +2000,6 @@
             "stream_url": "https://tvsen7.aynaott.com/disney/index.m3u8",
             "referer": "https://web.aynaott.com/",
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-        },
-        {
-            "name": "Sonic Bangla",
-            "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonic_bangla.png",
-            "group": "Kids",
-            "stream_url": "http://bosstv.click:8080/live/18012689/77561563/92412.ts"
         },
         {
             "name": "0. Discovery Family",
