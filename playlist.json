@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 372,
+    "total_channels": 373,
     "status": "success",
     "channels": [
         {
@@ -357,6 +357,12 @@
             "logo": "https://i.imgur.com/Qbt6q4z.png",
             "group": "Bangla",
             "stream_url": "https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8"
+        },
+        {
+            "name": "Deepto",
+            "logo": "https://i.postimg.cc/9XPHbts0/20250529-103607.png",
+            "group": "Bangla",
+            "stream_url": "https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8"
         },
         {
             "name": "Deepto TV",
